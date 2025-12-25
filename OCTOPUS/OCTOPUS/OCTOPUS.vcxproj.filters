@@ -1,0 +1,1380 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>qml;cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>qrc;rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Form Files">
+      <UniqueIdentifier>{99349809-55BA-4b9d-BF79-8FDBB0286EB3}</UniqueIdentifier>
+      <Extensions>ui</Extensions>
+    </Filter>
+    <Filter Include="Translation Files">
+      <UniqueIdentifier>{639EADAA-A684-42e4-A9AD-28FC9BCB8F7C}</UniqueIdentifier>
+      <Extensions>ts</Extensions>
+    </Filter>
+    <Filter Include="NewFilter1">
+      <UniqueIdentifier>{8f12ea2b-2dda-4ba6-8138-350c0633bfd9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <QtRcc Include="OCTOPUS.qrc">
+      <Filter>Resource Files</Filter>
+    </QtRcc>
+    <QtUic Include="OCTOPUS.ui">
+      <Filter>Form Files</Filter>
+    </QtUic>
+    <QtMoc Include="OCTOPUS.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <ClCompile Include="OCTOPUS.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\Linphone\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\account\AccountCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\account\AccountDeviceCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\account\AccountDeviceGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\account\AccountDeviceList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\account\AccountDeviceProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\account\AccountGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\account\AccountList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\account\AccountProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\address-books\carddav\CarddavCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\address-books\carddav\CarddavGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\address-books\carddav\CarddavList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\address-books\carddav\CarddavProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\address-books\ldap\LdapCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\address-books\ldap\LdapGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\address-books\ldap\LdapList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\address-books\ldap\LdapProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\call\CallCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\call\CallGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\call\CallList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\call\CallProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\call-history\CallHistoryCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\call-history\CallHistoryGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\call-history\CallHistoryList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\call-history\CallHistoryProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\camera\CameraDummy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\camera\CameraGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\camera\PreviewManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\ChatCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\ChatGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\ChatList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\ChatProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\files\ChatMessageFileList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\files\ChatMessageFileProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\message\ChatMessageCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\message\ChatMessageGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\message\EventLogCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\message\EventLogGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\message\EventLogList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\message\EventLogProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\message\content\ChatMessageContentCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\message\content\ChatMessageContentGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\message\content\ChatMessageContentList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\message\content\ChatMessageContentProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\message\imdn\ImdnStatusList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\chat\message\imdn\ImdnStatusProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\conference\ConferenceCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\conference\ConferenceGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\conference\ConferenceInfoCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\conference\ConferenceInfoGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\conference\ConferenceInfoList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\conference\ConferenceInfoProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\emoji\EmojiList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\emoji\EmojiModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\emoji\EmojiProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\event-count-notifier\AbstractEventCountNotifier.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\event-count-notifier\EventCountNotifierSystemTrayIcon.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\fps-counter\FPSCounter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\friend\FriendCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\friend\FriendGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\logger\QtLogger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\login\LoginPage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\notifier\Notifier.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\participant\ParticipantCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\participant\ParticipantDeviceCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\participant\ParticipantDeviceGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\participant\ParticipantDeviceList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\participant\ParticipantDeviceProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\participant\ParticipantGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\participant\ParticipantInfoList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\participant\ParticipantInfoProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\participant\ParticipantList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\participant\ParticipantProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\path\Paths.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\payload-type\DownloadablePayloadTypeCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\payload-type\PayloadTypeCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\payload-type\PayloadTypeGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\payload-type\PayloadTypeList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\payload-type\PayloadTypeProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\phone-number\PhoneNumber.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\phone-number\PhoneNumberList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\phone-number\PhoneNumberProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\proxy\LimitProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\proxy\ListProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\proxy\Proxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\proxy\SortFilterProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\recorder\RecorderCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\recorder\RecorderGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\register\RegisterPage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\screen\ScreenList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\screen\ScreenProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\search\MagicSearchList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\search\MagicSearchProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\setting\SettingsCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\singleapplication\singleapplication.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\singleapplication\singleapplication_p.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\singleapplication\SingleApplicationDBus.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\sound-player\SoundPlayerCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\sound-player\SoundPlayerGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\timezone\TimeZone.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\timezone\TimeZoneList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\timezone\TimeZoneProxy.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\translator\DefaultTranslatorCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\variant\VariantList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\videoSource\VideoSourceDescriptorCore.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\videoSource\VideoSourceDescriptorGui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\core\App.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\account\AccountDeviceModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\account\AccountManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\account\AccountManagerServicesModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\account\AccountManagerServicesRequestModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\account\AccountModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\address-books\carddav\CarddavModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\address-books\ldap\LdapModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\auth\OIDCModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\call\CallModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\call-history\CallHistoryModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\chat\ChatModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\chat\message\ChatMessageModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\chat\message\EventLogModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\chat\message\content\ChatMessageContentModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\cli\CliModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\conference\ConferenceInfoModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\conference\ConferenceModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\conference\ConferenceSchedulerModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\core\CoreModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\friend\FriendModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\friend\FriendsManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\logger\LoggerListener.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\logger\LoggerModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\object\SafeObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\object\VariantObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\participant\ParticipantDeviceModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\participant\ParticipantModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\payload-type\DownloadablePayloadTypeModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\payload-type\PayloadTypeModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\recorder\RecorderModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\search\MagicSearchModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\setting\MediastreamerUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\setting\SettingsModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\sound-player\SoundPlayerModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\tool\ToolModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\tool\VfsUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\model\videoSource\VideoSourceDescriptorModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\Constants.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\EnumsToString.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\LinphoneEnums.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\QExifImageHeader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\UriTools.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\Utils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\accessibility\AccessibilityHelper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\accessibility\FocusHelper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\accessibility\KeyboardShortcuts.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\file\FileDownloader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\file\FileExtractor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\file\TemporaryFile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\native\DesktopToolsLinux.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\native\DesktopToolsMacOs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\native\DesktopToolsWindows.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\native\screen-saver\ScreenSaverDBus.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\native\screen-saver\ScreenSaverXdg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\providers\AvatarProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\providers\EmojiProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\providers\ExternalImageProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\providers\ImageProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\providers\ScreenProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\providers\ThumbnailProvider.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\providers\VideoFrameGrabber.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\request\CallbackHelper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\request\RequestDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\thread\Thread.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Linphone\tool\ui\DashRectangle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <QtMoc Include="..\..\Linphone\core\account\AccountCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\account\AccountDeviceCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\account\AccountDeviceGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\account\AccountDeviceList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\account\AccountDeviceProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\account\AccountGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\account\AccountList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\account\AccountProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\address-books\carddav\CarddavCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\address-books\carddav\CarddavGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\address-books\carddav\CarddavList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\address-books\carddav\CarddavProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\address-books\ldap\LdapCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\address-books\ldap\LdapGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\address-books\ldap\LdapList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\address-books\ldap\LdapProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\call\CallCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\call\CallGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\call\CallList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\call\CallProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\call-history\CallHistoryCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\call-history\CallHistoryGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\call-history\CallHistoryList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\call-history\CallHistoryProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\camera\CameraGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\camera\PreviewManager.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\ChatCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\ChatGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\ChatList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\ChatProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\files\ChatMessageFileList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\files\ChatMessageFileProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\message\ChatMessageCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\message\ChatMessageGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\message\EventLogCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\message\EventLogGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\message\EventLogList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\message\EventLogProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\message\content\ChatMessageContentCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\message\content\ChatMessageContentGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\message\content\ChatMessageContentList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\message\content\ChatMessageContentProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\message\imdn\ImdnStatusList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\chat\message\imdn\ImdnStatusProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\conference\ConferenceCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\conference\ConferenceGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\conference\ConferenceInfoCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\conference\ConferenceInfoGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\conference\ConferenceInfoList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\conference\ConferenceInfoProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\emoji\EmojiList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\emoji\EmojiModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\emoji\EmojiProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\event-count-notifier\AbstractEventCountNotifier.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\fps-counter\FPSCounter.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\friend\FriendCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\friend\FriendGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\logger\QtLogger.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\login\LoginPage.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\notifier\Notifier.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\participant\ParticipantCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\participant\ParticipantDeviceCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\participant\ParticipantDeviceGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\participant\ParticipantDeviceList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\participant\ParticipantDeviceProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\participant\ParticipantGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\participant\ParticipantInfoList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\participant\ParticipantInfoProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\participant\ParticipantList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\participant\ParticipantProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\payload-type\DownloadablePayloadTypeCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\payload-type\PayloadTypeCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\payload-type\PayloadTypeGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\payload-type\PayloadTypeList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\payload-type\PayloadTypeProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\phone-number\PhoneNumber.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\phone-number\PhoneNumberList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\phone-number\PhoneNumberProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\proxy\LimitProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\proxy\ListProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\proxy\Proxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\proxy\SortFilterProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\recorder\RecorderCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\recorder\RecorderGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\register\RegisterPage.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\screen\ScreenList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\screen\ScreenProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\search\MagicSearchList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\search\MagicSearchProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\setting\SettingsCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\singleapplication\singleapplication.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\singleapplication\singleapplication_p.h">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\singleapplication\SingleApplicationDBusPrivate.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\sound-player\SoundPlayerCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\sound-player\SoundPlayerGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\timezone\TimeZone.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\timezone\TimeZoneList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\timezone\TimeZoneProxy.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\variant\VariantList.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\videoSource\VideoSourceDescriptorCore.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\videoSource\VideoSourceDescriptorGui.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\core\App.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\account\AccountDeviceModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\account\AccountManager.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\account\AccountManagerServicesModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\account\AccountManagerServicesRequestModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\account\AccountModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\address-books\carddav\CarddavModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\address-books\ldap\LdapModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\auth\OIDCModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\call\CallModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\call-history\CallHistoryModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\chat\ChatModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\chat\message\ChatMessageModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\chat\message\EventLogModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\chat\message\content\ChatMessageContentModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\cli\CliModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\conference\ConferenceInfoModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\conference\ConferenceModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\conference\ConferenceSchedulerModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\core\CoreModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\friend\FriendModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\friend\FriendsManager.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\listener\Listener.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\logger\LoggerListener.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\logger\LoggerModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\object\SafeObject.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\object\VariantObject.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\participant\ParticipantDeviceModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\participant\ParticipantModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\payload-type\DownloadablePayloadTypeModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\payload-type\PayloadTypeModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\recorder\RecorderModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\search\MagicSearchModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\setting\SettingsModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\sound-player\SoundPlayerModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\tool\ToolModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\model\videoSource\VideoSourceDescriptorModel.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\Constants.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\EnumsToString.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\LinphoneEnums.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\Utils.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\accessibility\AccessibilityHelper.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\accessibility\FocusHelper.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\accessibility\KeyboardShortcuts.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\file\FileDownloader.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\file\FileExtractor.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\file\TemporaryFile.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\native\DesktopToolsLinux.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\native\DesktopToolsMacOs.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\native\DesktopToolsWindows.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\native\screen-saver\ScreenSaverDBus.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\native\screen-saver\ScreenSaverXdg.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\providers\VideoFrameGrabber.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\request\CallbackHelper.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\request\RequestDialog.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+    <QtMoc Include="..\..\Linphone\tool\ui\DashRectangle.hpp">
+      <Filter>Header Files</Filter>
+    </QtMoc>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\Linphone\core\camera\CameraDummy.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\core\event-count-notifier\EventCountNotifierMacOs.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\core\event-count-notifier\EventCountNotifierSystemTrayIcon.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\core\path\Paths.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\core\proxy\AbstractListProxy.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\core\proxy\AbstractMapProxy.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\core\proxy\AbstractSortFilterProxy.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\core\translator\DefaultTranslatorCore.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\model\setting\MediastreamerUtils.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\model\tool\VfsUtils.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\tool\AbstractObject.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\tool\QExifImageHeader.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\tool\UriTools.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\tool\native\DesktopTools.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\tool\providers\AvatarProvider.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\tool\providers\EmojiProvider.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\tool\providers\ExternalImageProvider.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\tool\providers\ImageProvider.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\tool\providers\ScreenProvider.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\tool\providers\ThumbnailProvider.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\tool\thread\SafeConnection.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\tool\thread\SafeSharedPointer.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Linphone\tool\thread\Thread.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\Linphone\core\event-count-notifier\EventCountNotifierMacOs.m" />
+    <None Include="..\..\Linphone\tool\native\DesktopToolsMacOsNative.mm" />
+    <None Include="..\..\Linphone\tool\native\screen-saver\ScreenSaverMacOs.m" />
+    <None Include="..\..\Linphone\tool\native\state-process\StateProcessMacOs.mm" />
+    <None Include="..\..\Linphone\view\Control\Button\BigButton.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\Button.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\CalendarComboBox.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\CheckableButton.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\CheckBox.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\ComboBox.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\CountryIndicatorCombobox.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\HelpIconLabelButton.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\IconButton.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\IconLabelButton.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\LabelButton.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\MediumButton.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\PopupButton.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\RadioButton.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\RoundButton.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\SecurityRadioButton.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\Slider.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\SmallButton.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\Switch.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\Settings\ComboSetting.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Button\Settings\SwitchSetting.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\Carousel.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\CreationFormLayout.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\DetailLayout.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\FormItemLayout.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\GroupCreationFormLayout.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\ScrollBar.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\Section.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\TabBar.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\VerticalTabBar.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\Call\ActiveSpeakerLayout.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\Call\CallGridLayout.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\Call\CallHistoryLayout.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\Call\CallLayout.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\Call\Mosaic.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\Chat\ChatFilesGridLayout.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\Contact\ContactLayout.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\Contact\PresenceNoteLayout.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Container\Main\MainRightPanel.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\BusyIndicator.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\EffectImage.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Flickable.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\GradientRectangle.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\HorizontalBar.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\MediaProgressBar.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\ProgressBar.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\RoundedPane.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\RoundProgressBar.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Sticker.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\TemporaryText.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Text.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\ToolTip.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\UnreadNotification.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Call\CallHistoryListView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Call\CallListView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Call\CallStatistics.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\AnimatedImageFileView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\ChatAudioContent.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\ChatListView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\ChatMessage.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\ChatMessageContent.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\ChatMessageInvitationBubble.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\ChatMessagesListView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\ChatTextContent.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\EphemeralEvent.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\Event.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\FileView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\ImageFileView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\VideoFileView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Chat\Emoji\EmojiPicker.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Contact\AllContactListView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Contact\Avatar.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Contact\Contact.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Contact\ContactListItem.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Contact\ContactListView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Contact\ContactStatusPopup.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Contact\Presence.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Contact\PresenceSetCustomStatus.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Contact\PresenceStatusItem.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Contact\Voicemail.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Meeting\MeetingListView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Participant\ParticipantDeviceListView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Participant\ParticipantInfoListView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Participant\ParticipantListView.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Display\Settings\SettingsMenuItem.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Form\Call\ChangeLayoutForm.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Form\Login\LoginForm.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Form\Settings\EncryptionSettings.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Form\Settings\MultimediaSettings.qml">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\..\Linphone\view\Control\Form\Settings\ScreencastSettings.qml">
+      <Filter>Source Files</Filter>
+    </None>
+  </ItemGroup>
+</Project>

@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.16)
 
-project(Linphone VERSION 6.2.0 LANGUAGES CXX)
+project(Linphone VERSION 6.0.0 LANGUAGES CXX)
 
 ################################################################
 #						PACKAGES
@@ -15,14 +15,43 @@ foreach(PACKAGE ${LINPHONE_PACKAGES})
 	endif()
 endforeach()
 
+# Include BCToolbox CMake utils - required for bc_compute_full_version and bc_parse_full_version
+if(BCToolbox_CMAKE_UTILS AND EXISTS "${BCToolbox_CMAKE_UTILS}")
+	include("${BCToolbox_CMAKE_UTILS}")
+else()
+	message(STATUS "BCToolbox_CMAKE_UTILS: ${BCToolbox_CMAKE_UTILS}")
+	message(STATUS "BCToolbox_CMAKE_DIR: ${BCToolbox_CMAKE_DIR}")
+	message(STATUS "LINPHONE_OUTPUT_DIR: ${LINPHONE_OUTPUT_DIR}")
+	if(BCToolbox_CMAKE_DIR AND EXISTS "${BCToolbox_CMAKE_DIR}/BCToolboxCMakeUtils.cmake")
+		set(BCToolbox_CMAKE_UTILS "${BCToolbox_CMAKE_DIR}/BCToolboxCMakeUtils.cmake")
+		include("${BCToolbox_CMAKE_UTILS}")
+	else()
+		message(FATAL_ERROR "BCToolbox CMake utils not found. BCToolbox_CMAKE_UTILS: '${BCToolbox_CMAKE_UTILS}', BCToolbox_CMAKE_DIR: '${BCToolbox_CMAKE_DIR}'. Please ensure BCToolbox is properly installed.")
+	endif()
+endif()
+
 
 set(TARGET_NAME Linphone)
+if(NOT LinphoneCxx_TARGET)
+	message(FATAL_ERROR "LinphoneCxx_TARGET is not set. LinphoneCxx package was not found correctly.")
+endif()
+if(NOT Mediastreamer2_TARGET)
+	message(FATAL_ERROR "Mediastreamer2_TARGET is not set. Mediastreamer2 package was not found correctly.")
+endif()
+if(NOT LibLinphone_TARGET)
+	message(FATAL_ERROR "LibLinphone_TARGET is not set. LibLinphone package was not found correctly.")
+endif()
 set(APP_TARGETS ${LinphoneCxx_TARGET}
 				${Mediastreamer2_TARGET}#MediastreamerUtils
 				${LibLinphone_TARGET})#Liblinphone
 
 set(QT_DEFAULT_MAJOR_VERSION 6)
-set(QT_PACKAGES Quick Qml Widgets Svg Multimedia Test NetworkAuth Concurrent)# Search Core at first for initialize Qt scripts for next find_packages.
+set(QT_PACKAGES Quick Qml Widgets Svg Multimedia Test Concurrent)# Search Core at first for initialize Qt scripts for next find_packages.
+# NetworkAuth is optional - try to find it but don't fail if not found
+find_package(Qt6 QUIET COMPONENTS NetworkAuth)
+if(Qt6NetworkAuth_FOUND)
+	list(APPEND QT_PACKAGES NetworkAuth)
+endif()
 if (UNIX AND NOT APPLE)
 	list(APPEND QT_PACKAGES DBus)
 endif()
@@ -141,6 +170,11 @@ RESOURCE_PREFIX ${LANGUAGES_DIRECTORY})
 
 # set application details
 if(WIN32)
+	# Set variables needed for appDetailsWindows.rc.in template
+	set(FULL_VERSION ${LINPHONEAPP_VERSION})
+	set(version_major ${LINPHONE_MAJOR_VERSION})
+	set(version_minor ${LINPHONE_MINOR_VERSION})
+	set(version_patch ${LINPHONE_MICRO_VERSION})
 	configure_file("${CMAKE_SOURCE_DIR}/cmake/install/windows/appDetailsWindows.rc.in" "${CMAKE_CURRENT_BINARY_DIR}/appDetailsWindows.rc")
 	set(_APPDETAILS_RC_FILE ${CMAKE_CURRENT_BINARY_DIR}/appDetailsWindows.rc)
 endif()
@@ -163,6 +197,7 @@ qt6_add_executable(Linphone
 set_source_files_properties(${_LINPHONEAPP_QML_SINGLETONS} PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 
 qt_policy(SET QTP0001 NEW)
+qt_policy(SET QTP0004 NEW)
 qt6_add_qml_module(Linphone
     URI Linphone
     VERSION 1.0
@@ -173,6 +208,18 @@ qt6_add_qml_module(Linphone
 if (WIN32)
 	if(MSVC AND (CMAKE_BUILD_TYPE STREQUAL "Debug" OR CMAKE_BUILD_TYPE STREQUAL "RelWithDebInfo"))
 		install(FILES "$<TARGET_PDB_FILE:${TARGET_NAME}>" DESTINATION ${CMAKE_INSTALL_BINDIR})
+	endif()
+	# Install required DLLs from LINPHONE_OUTPUT_DIR
+	if(LINPHONE_OUTPUT_DIR)
+		set(REQUIRED_DLLS gsm.dll bv16.dll decaf.dll)
+		foreach(DLL ${REQUIRED_DLLS})
+			if(EXISTS "${LINPHONE_OUTPUT_DIR}/bin/${DLL}")
+				install(FILES "${LINPHONE_OUTPUT_DIR}/bin/${DLL}"
+					DESTINATION ${CMAKE_INSTALL_BINDIR}
+					OPTIONAL
+				)
+			endif()
+		endforeach()
 	endif()
 endif()
 

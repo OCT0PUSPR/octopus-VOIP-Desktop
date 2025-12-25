@@ -1,0 +1,21 @@
+var searchData=
+[
+  ['dbcurveidbyte',['DBCurveIdByte',['../namespacelime_1_1settings.html#a5418c4b50908def99266e203a93e7993',1,'lime::settings']]],
+  ['dbinactiveuserbit',['DBInactiveUserBit',['../namespacelime_1_1settings.html#a4c2d9bb103bd017eb0ef39644be21c29',1,'lime::settings']]],
+  ['dbinvalidik',['DBInvalidIk',['../namespacelime_1_1settings.html#adf60f96b01dede46a01f29c42712e601',1,'lime::settings']]],
+  ['dbuserversion',['DBuserVersion',['../namespacelime_1_1settings.html#ac774470a502b335075bd8efa78a75de3',1,'lime::settings']]],
+  ['deviceid',['deviceId',['../classorg_1_1linphone_1_1lime_1_1_recipient_data.html#ad340270176340ef609451fe4ec2d9f26',1,'org.linphone.lime.RecipientData.deviceId()'],['../structlime_1_1_x3_d_h__peer_bundle.html#af36509e837b1365dc1c5c0ab7cab4e40',1,'lime::X3DH_peerBundle::deviceId()'],['../structlime_1_1_recipient_data.html#acd47f03433490c30097a88ae15239b2d',1,'lime::RecipientData::deviceId()'],['../structlime__ffi___recipient_data__t.html#ab8fd67810e6e5a39e9532c1a48b5aac4',1,'lime_ffi_RecipientData_t::deviceId()']]],
+  ['dhr',['DHr',['../structlime_1_1_receiver_key_chain.html#abb41068e5ab389786bc1a1c698350b63',1,'lime::ReceiverKeyChain']]],
+  ['direct',['DIRECT',['../_l_i_c_e_n_s_e_8txt.html#a3ec1cea54e2171deda9faf1658403094',1,'LICENSE.txt']]],
+  ['dr_5fv01',['DR_v01',['../namespacelime_1_1double__ratchet__protocol.html#a8f050683952f26eb7465e29c70ef3d58',1,'lime::double_ratchet_protocol']]],
+  ['drchainkeysize',['DRChainKeySize',['../namespacelime_1_1settings.html#ae10b6dd6a46afe45b4ef91ef08d5b054',1,'lime::settings']]],
+  ['drmessage',['DRmessage',['../classorg_1_1linphone_1_1lime_1_1_recipient_data.html#a128f69052f8170160505ac283b861cf4',1,'org.linphone.lime.RecipientData.DRmessage()'],['../structlime_1_1_recipient_data.html#a7efedd177e99546be34f112052832c32',1,'lime::RecipientData::DRmessage()'],['../structlime__ffi___recipient_data__t.html#ab930e2334990d37b24c847c294ddd7dd',1,'lime_ffi_RecipientData_t::DRmessage()'],['../enumorg_1_1linphone_1_1lime_1_1_lime_encryption_policy.html#a33a54a6aea33b0aa56b87fa5d0d74fc2',1,'org.linphone.lime.LimeEncryptionPolicy.DRMESSAGE()']]],
+  ['drmessageauthtagsize',['DRMessageAuthTagSize',['../namespacelime_1_1settings.html#a050e37f4e0b13c9e64314d1323f6849d',1,'lime::settings']]],
+  ['drmessageivsize',['DRMessageIVSize',['../namespacelime_1_1settings.html#a87fe88744e89dced1afb8d82b581d262',1,'lime::settings']]],
+  ['drmessagekeysize',['DRMessageKeySize',['../namespacelime_1_1settings.html#a1d6997d61bd0acabee4d2f12f7f4ace2',1,'lime::settings']]],
+  ['drmessagesize',['DRmessageSize',['../structlime__ffi___recipient_data__t.html#a9a40775b58be9a743eb864b10d941e2c',1,'lime_ffi_RecipientData_t']]],
+  ['drrandomseedsize',['DRrandomSeedSize',['../namespacelime_1_1settings.html#a14ac46e08bacf8b1ecbc0041edbccb54',1,'lime::settings']]],
+  ['drsession',['DRSession',['../structlime_1_1_recipient_infos.html#af6e3e599d0ccacd04fc6c671cdcdddae',1,'lime::RecipientInfos']]],
+  ['drsession_5flimbotime_5fdays',['DRSession_limboTime_days',['../namespacelime_1_1settings.html#a5907ece7b8c719c4e9ec9d1019d09645',1,'lime::settings']]],
+  ['drsessionsharedadsize',['DRSessionSharedADSize',['../namespacelime_1_1settings.html#ac7f1c7fa2c814268faff3f4970e5800d',1,'lime::settings']]]
+];

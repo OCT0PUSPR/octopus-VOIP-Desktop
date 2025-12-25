@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LinphoneWrapper.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+05b06f95ee08443b98d71b46175cf5ad249aa23a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2c6b4a0cf9e69904ab162a1602d085b004e7bee1")]
 [assembly: System.Reflection.AssemblyProductAttribute("LinphoneWrapper.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LinphoneWrapper.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['integertag',['IntegerTag',['../structjni_1_1_integer_tag.html',1,'jni']]],
+  ['is_5ferror_5fcode_5fenum_3c_20jni_3a_3aerror_20_3e',['is_error_code_enum&lt; jni::error &gt;',['../structstd_1_1is__error__code__enum_3_01jni_1_1error_01_4.html',1,'std']]],
+  ['isarray',['IsArray',['../structjni_1_1_is_array.html',1,'jni']]],
+  ['isarray_3c_20jarray_3c_20e_20_3e_20_3e',['IsArray&lt; jarray&lt; E &gt; &gt;',['../structjni_1_1_is_array_3_01jarray_3_01_e_01_4_01_4.html',1,'jni']]],
+  ['isarraylike',['IsArraylike',['../structjni_1_1_is_arraylike.html',1,'jni']]],
+  ['isarraylike_3c_20e_5bn_5d_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_3e',['IsArraylike&lt; E[n]                                                                                                                                                   &gt;',['../structjni_1_1_is_arraylike_3_01_e[n]_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_017d4b7f395b4d74ef363d6486d67c4f04.html',1,'jni']]],
+  ['isarraylike_3c_20std_3a_3aarray_3c_20e_2c_20n_20_3e_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_3e',['IsArraylike&lt; std::array&lt; E, n &gt;                                                           &gt;',['../structjni_1_1_is_arraylike_3_01std_1_1array_3_01_e_00_01n_01_4_01_01_01_01_01_01_01_01_01_01_01_6674b7329aff0e60b090504e3b495860.html',1,'jni']]],
+  ['isarraylike_3c_20std_3a_3abasic_5fstring_3c_20c_2c_20t_2c_20a_20_3e_20_3e',['IsArraylike&lt; std::basic_string&lt; C, T, A &gt; &gt;',['../structjni_1_1_is_arraylike_3_01std_1_1basic__string_3_01_c_00_01_t_00_01_a_01_4_01_4.html',1,'jni']]],
+  ['isarraylike_3c_20std_3a_3avector_3c_20e_2c_20a_20_3e_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_3e',['IsArraylike&lt; std::vector&lt; E, A &gt;                                                   &gt;',['../structjni_1_1_is_arraylike_3_01std_1_1vector_3_01_e_00_01_a_01_4_01_01_01_01_01_01_01_01_01_01_0c31bad68dfdd8accda2849eccc111a83.html',1,'jni']]],
+  ['isprimitive',['IsPrimitive',['../structjni_1_1_is_primitive.html',1,'jni']]],
+  ['isprimitive_3c_20jboolean_20_3e',['IsPrimitive&lt; jboolean &gt;',['../structjni_1_1_is_primitive_3_01jboolean_01_4.html',1,'jni']]],
+  ['isprimitive_3c_20jbyte_20_20_20_20_20_20_20_20_20_20_20_3e',['IsPrimitive&lt; jbyte           &gt;',['../structjni_1_1_is_primitive_3_01jbyte_01_01_01_01_01_01_01_01_01_01_01_4.html',1,'jni']]],
+  ['isprimitive_3c_20jchar_20_20_20_20_20_20_20_20_20_20_20_3e',['IsPrimitive&lt; jchar           &gt;',['../structjni_1_1_is_primitive_3_01jchar_01_01_01_01_01_01_01_01_01_01_01_4.html',1,'jni']]],
+  ['isprimitive_3c_20jdouble_20_3e',['IsPrimitive&lt; jdouble &gt;',['../structjni_1_1_is_primitive_3_01jdouble_01_4.html',1,'jni']]],
+  ['isprimitive_3c_20jfloat_20_20_20_3e',['IsPrimitive&lt; jfloat   &gt;',['../structjni_1_1_is_primitive_3_01jfloat_01_01_01_4.html',1,'jni']]],
+  ['isprimitive_3c_20jint_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_3e',['IsPrimitive&lt; jint                   &gt;',['../structjni_1_1_is_primitive_3_01jint_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_4.html',1,'jni']]],
+  ['isprimitive_3c_20jlong_20_20_20_20_20_20_20_20_20_20_20_3e',['IsPrimitive&lt; jlong           &gt;',['../structjni_1_1_is_primitive_3_01jlong_01_01_01_01_01_01_01_01_01_01_01_4.html',1,'jni']]],
+  ['isprimitive_3c_20jshort_20_20_20_3e',['IsPrimitive&lt; jshort   &gt;',['../structjni_1_1_is_primitive_3_01jshort_01_01_01_4.html',1,'jni']]],
+  ['isreference',['IsReference',['../structjni_1_1_is_reference.html',1,'jni']]],
+  ['isreference_3c_20jclass_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_20_3e',['IsReference&lt; jclass                   &gt;',['../structjni_1_1_is_reference_3_01jclass_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_01_4.html',1,'jni']]],
+  ['isreference_3c_20jobject_20_20_20_20_20_20_20_20_20_20_20_3e',['IsReference&lt; jobject           &gt;',['../structjni_1_1_is_reference_3_01jobject_01_01_01_01_01_01_01_01_01_01_01_4.html',1,'jni']]],
+  ['isreference_3c_20jstring_20_20_20_20_20_20_20_20_20_20_20_3e',['IsReference&lt; jstring           &gt;',['../structjni_1_1_is_reference_3_01jstring_01_01_01_01_01_01_01_01_01_01_01_4.html',1,'jni']]],
+  ['isreference_3c_20jthrowable_20_3e',['IsReference&lt; jthrowable &gt;',['../structjni_1_1_is_reference_3_01jthrowable_01_4.html',1,'jni']]]
+];

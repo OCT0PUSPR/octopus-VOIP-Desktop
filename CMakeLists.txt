@@ -98,6 +98,21 @@ elseif(WIN32)
 else()
 endif()
 
+# Configure prebuilt SDK early if specified (before LINPHONE_OUTPUT_DIR is used)
+if(ENABLE_PREBUILT_SDK AND LINPHONE_SDK_PREBUILT_PATH)
+	if(NOT IS_ABSOLUTE "${LINPHONE_SDK_PREBUILT_PATH}")
+		get_filename_component(LINPHONE_SDK_PREBUILT_PATH "${CMAKE_CURRENT_SOURCE_DIR}/${LINPHONE_SDK_PREBUILT_PATH}" ABSOLUTE)
+	endif()
+	if(NOT EXISTS "${LINPHONE_SDK_PREBUILT_PATH}")
+		message(FATAL_ERROR "Prebuilt SDK path does not exist: ${LINPHONE_SDK_PREBUILT_PATH}")
+	endif()
+	message(STATUS "Using prebuilt SDK from: ${LINPHONE_SDK_PREBUILT_PATH}")
+	# Add prebuilt SDK to CMAKE_PREFIX_PATH so find_package can locate it
+	list(APPEND CMAKE_PREFIX_PATH "${LINPHONE_SDK_PREBUILT_PATH}")
+	# Set LINPHONE_OUTPUT_DIR to the prebuilt SDK so Find modules can locate targets
+	set(LINPHONE_OUTPUT_DIR "${LINPHONE_SDK_PREBUILT_PATH}" CACHE PATH "Linphone SDK output directory" FORCE)
+endif()
+
 if(NOT LINPHONE_OUTPUT_DIR)# set this variable only if you don't build the module
 	set(LINPHONE_OUTPUT_DIR "${CMAKE_INSTALL_PREFIX}")# Cannot be different from the current CMAKE_INSTALL_PREFIX
 endif()
@@ -180,6 +195,9 @@ add_option(OPTION_LIST ENABLE_WINDOWS_TOOLS_CHECK "Enable tools checks on Window
 
 add_cache(OPTION_LIST LINPHONE_SDK_MAKE_RELEASE_FILE_URL "Make a RELEASE file that work along check_version and use this URL" "")
 
+# Prebuilt SDK configuration
+add_cache(OPTION_LIST LINPHONE_SDK_PREBUILT_PATH "Path to prebuilt Linphone SDK (leave empty to build from source)" "")
+add_option(OPTION_LIST ENABLE_PREBUILT_SDK "Use prebuilt SDK instead of building from source" OFF)
 
 add_option(OPTION_LIST ENABLE_OPENH264 "Enable the use of OpenH264 codec" ${ENABLE_VIDEO})
 add_option(OPTION_LIST ENABLE_SCREENSHARING "Enable screen sharing." ${ENABLE_VIDEO})
@@ -228,6 +246,7 @@ endif()
 
 if(NOT APPLE OR MONO_ARCH)
 	add_custom_target(linphone-deps)
+	
 	if(NOT LINPHONE_QT_ONLY)
 		function(add_external)
 			set(CMAKE_POLICY_DEFAULT_CMP0077 NEW) # Prevent project from overriding the options we just set here

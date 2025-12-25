@@ -1,0 +1,5 @@
+var searchData=
+[
+  ['valid',['valid',['../classlime_1_1double__ratchet__protocol_1_1_d_r_header.html#a8ef52e5dbca2b6d1ead1e62bd05fc045',1,'lime::double_ratchet_protocol::DRHeader']]],
+  ['verify',['verify',['../classlime_1_1bctbx___e_d_d_s_a.html#ac6e4bd598e3c4bdcce245fa2187a3f90',1,'lime::bctbx_EDDSA::verify(const std::vector&lt; uint8_t &gt; &amp;message, const DSA&lt; Curve, lime::DSAtype::signature &gt; &amp;signature) override'],['../classlime_1_1bctbx___e_d_d_s_a.html#af291648df701025485a5b85ddf99ef99',1,'lime::bctbx_EDDSA::verify(const X&lt; Curve, lime::Xtype::publicKey &gt; &amp;message, const DSA&lt; Curve, lime::DSAtype::signature &gt; &amp;signature) override'],['../classlime_1_1_signature.html#aa1b70efa269cf3d7d0c97b19add701b7',1,'lime::Signature::verify(const std::vector&lt; uint8_t &gt; &amp;message, const DSA&lt; Curve, lime::DSAtype::signature &gt; &amp;signature)=0'],['../classlime_1_1_signature.html#a1db5d13d42fbb7b351ed7b11feb54fad',1,'lime::Signature::verify(const X&lt; Curve, lime::Xtype::publicKey &gt; &amp;message, const DSA&lt; Curve, lime::DSAtype::signature &gt; &amp;signature)=0']]]
+];

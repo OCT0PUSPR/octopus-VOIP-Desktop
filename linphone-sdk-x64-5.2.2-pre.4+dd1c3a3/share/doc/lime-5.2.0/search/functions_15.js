@@ -1,0 +1,5 @@
+var searchData=
+[
+  ['weakreference',['WeakReference',['../classjni_1_1_weak_reference.html#aa148c843d3169eddf7eecd01e5ba4b05',1,'jni::WeakReference']]],
+  ['wrap',['Wrap',['../structjni_1_1_primitive_type_wrapper.html#a3f0793bca684d05c6110650e7c9aa38f',1,'jni::PrimitiveTypeWrapper::Wrap()'],['../structjni_1_1_wrapper_3_01const_01char16__t_01_5_01_4.html#a5495f68ae0265280fed15093a919f3ee',1,'jni::Wrapper&lt; const char16_t * &gt;::Wrap()'],['../structjni_1_1_wrapper_3_01char16__t_01_5_01_4.html#ac7806f94583e80d94c671c059459c30c',1,'jni::Wrapper&lt; char16_t * &gt;::Wrap()'],['../structjni_1_1_wrapper_3_01jsize_01_4.html#a349d3a2f0beb856384bc46eca97608b3',1,'jni::Wrapper&lt; jsize &gt;::Wrap()'],['../structjni_1_1_reference_type_wrapper.html#a5187d213e07998295f539ec3891a935e',1,'jni::ReferenceTypeWrapper::Wrap()'],['../structjni_1_1_wrapper_3_01version_01_4.html#a54f12069689a204b56b362462a5f4ffc',1,'jni::Wrapper&lt; version &gt;::Wrap()'],['../namespacejni.html#ab2463f6978dff0f0b06935bc8a172d33',1,'jni::Wrap()']]]
+];

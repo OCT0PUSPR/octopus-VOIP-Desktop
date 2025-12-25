@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['lime_5fffi_5fcallbackreturn_5ffail',['lime_ffi_CallbackReturn_fail',['../lime__ffi_8h.html#ac2fb94fc4cc75c819fb1f342e2dd63b4aa2f1324c5a575226ba9b9b6c65cd6308',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fcallbackreturn_5fsuccess',['lime_ffi_CallbackReturn_success',['../lime__ffi_8h.html#ac2fb94fc4cc75c819fb1f342e2dd63b4a1c736e28fc7674946d5e93ef53ad54b9',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fcurveid_5fc25519',['lime_ffi_CurveId_c25519',['../lime__ffi_8h.html#a2fd6eca0a53cc4a024994754374a0facaf81f1b19ca3ad413670c8ca39e85792c',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fcurveid_5fc448',['lime_ffi_CurveId_c448',['../lime__ffi_8h.html#a2fd6eca0a53cc4a024994754374a0facad21d6664efa85e3fe70a6a833ce0aa85',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fcurveid_5funset',['lime_ffi_CurveId_unset',['../lime__ffi_8h.html#a2fd6eca0a53cc4a024994754374a0faca7bd5a78db08d4db64d8c125c14b1021e',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fencryptionpolicy_5fciphermessage',['lime_ffi_EncryptionPolicy_cipherMessage',['../lime__ffi_8h.html#a41403710fa6602487c144de92a8a3662aba4c7393d979c5a45c4df9c35b5beda4',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fencryptionpolicy_5fdrmessage',['lime_ffi_EncryptionPolicy_DRMessage',['../lime__ffi_8h.html#a41403710fa6602487c144de92a8a3662a9315ff1b736b23c4b35925642d8f4a65',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fencryptionpolicy_5foptimizeglobalbandwidth',['lime_ffi_EncryptionPolicy_optimizeGlobalBandwidth',['../lime__ffi_8h.html#a41403710fa6602487c144de92a8a3662a5ae863de8254e96c5c64c4cd08e5f4fd',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fencryptionpolicy_5foptimizeuploadsize',['lime_ffi_EncryptionPolicy_optimizeUploadSize',['../lime__ffi_8h.html#a41403710fa6602487c144de92a8a3662a08750d5a881691b56611170743e9ca2d',1,'lime_ffi.h']]],
+  ['lime_5fffi_5finternal_5ferror',['LIME_FFI_INTERNAL_ERROR',['../lime__ffi_8h.html#a853560920e45c0a07f7bcc3c0751b73eaa75b6fcb1ddc6d1d2009c2097fba614d',1,'lime_ffi.h']]],
+  ['lime_5fffi_5finvalid_5fcurve_5fargument',['LIME_FFI_INVALID_CURVE_ARGUMENT',['../lime__ffi_8h.html#a853560920e45c0a07f7bcc3c0751b73ea9f789f476e4e5a8cf21748122c06270a',1,'lime_ffi.h']]],
+  ['lime_5fffi_5foutput_5fbuffer_5ftoo_5fsmall',['LIME_FFI_OUTPUT_BUFFER_TOO_SMALL',['../lime__ffi_8h.html#a853560920e45c0a07f7bcc3c0751b73eae1fa252175f17d77981f4b50cda846e5',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fpeerdevicestatus_5ffail',['lime_ffi_PeerDeviceStatus_fail',['../lime__ffi_8h.html#a999fce101987bca59ebcd23ec6a54925a200c2ce51c64b27bf5d8ed7e06814e5f',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fpeerdevicestatus_5ftrusted',['lime_ffi_PeerDeviceStatus_trusted',['../lime__ffi_8h.html#a999fce101987bca59ebcd23ec6a54925ae0626dedc914e17acac9861e22af0dbe',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fpeerdevicestatus_5funknown',['lime_ffi_PeerDeviceStatus_unknown',['../lime__ffi_8h.html#a999fce101987bca59ebcd23ec6a54925a7af39535ab310e44f8eb2d310d3da31d',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fpeerdevicestatus_5funsafe',['lime_ffi_PeerDeviceStatus_unsafe',['../lime__ffi_8h.html#a999fce101987bca59ebcd23ec6a54925a73c0fd285ea01447b2c6efabebf069b8',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fpeerdevicestatus_5funtrusted',['lime_ffi_PeerDeviceStatus_untrusted',['../lime__ffi_8h.html#a999fce101987bca59ebcd23ec6a54925a1ed484e8c1a02297b2d7b456a4b7f296',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fsuccess',['LIME_FFI_SUCCESS',['../lime__ffi_8h.html#a853560920e45c0a07f7bcc3c0751b73ea61945c9ec81427947aa34d8157dafadb',1,'lime_ffi.h']]],
+  ['lime_5fffi_5fuser_5fnot_5ffound',['LIME_FFI_USER_NOT_FOUND',['../lime__ffi_8h.html#a853560920e45c0a07f7bcc3c0751b73ea69a59bed32c6b3baca79383cc77d712e',1,'lime_ffi.h']]]
+];

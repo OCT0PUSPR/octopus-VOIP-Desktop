@@ -20,7 +20,7 @@
 #
 ################################################################################
 
-cmake_minimum_required(VERSION 3.5)
+cmake_minimum_required(VERSION 3.10)
 
 set(TARGET_NAME Linphone)
 
@@ -54,6 +54,20 @@ install(TARGETS ${TARGET_NAME}
 )
 
 install(FILES "${CMAKE_SOURCE_DIR}/Linphone/data/config/linphonerc-factory" DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}/${EXECUTABLE_NAME}")
+
+# Install SDK share resources (grammars, sounds, images, etc.) required at runtime
+if(EXISTS "${LINPHONE_OUTPUT_DIR}/share/belr")
+	install(DIRECTORY "${LINPHONE_OUTPUT_DIR}/share/belr" DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}" USE_SOURCE_PERMISSIONS)
+endif()
+if(EXISTS "${LINPHONE_OUTPUT_DIR}/share/sounds")
+	install(DIRECTORY "${LINPHONE_OUTPUT_DIR}/share/sounds" DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}" USE_SOURCE_PERMISSIONS)
+endif()
+if(EXISTS "${LINPHONE_OUTPUT_DIR}/share/linphone")
+	install(DIRECTORY "${LINPHONE_OUTPUT_DIR}/share/linphone" DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}" USE_SOURCE_PERMISSIONS)
+endif()
+if(EXISTS "${LINPHONE_OUTPUT_DIR}/share/images")
+	install(DIRECTORY "${LINPHONE_OUTPUT_DIR}/share/images" DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}" USE_SOURCE_PERMISSIONS)
+endif()
 
 set(LINPHONE_QML_DIR "${CMAKE_SOURCE_DIR}/Linphone/view")
 set(QT_PATH "${Qt6Core_DIR}/../../..")

@@ -26,7 +26,8 @@ else()
 endif()
 if(WIN32)
 	#Internal variable where to search MSYS2 programs
-	set(_DEFAULT_MSYS2_BIN_PATH "C:/msys64/usr/bin")
+	# Include both usr/bin and mingw64/bin paths to find tools installed via MSYS2
+	set(_DEFAULT_MSYS2_BIN_PATH "C:/msys64/mingw64/bin;C:/msys64/usr/bin")
 endif()
 	
 

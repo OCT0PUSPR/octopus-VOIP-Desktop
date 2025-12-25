@@ -1,0 +1,3944 @@
+{
+  "homepages": [],
+  "source_base_path": "C:/GitLab-Runner/builds/hexP7jis/1/BC/public/linphone-sdk/build-desktop/WORK/desktop/Build/linphone/wrappers/csharp/docfx_project",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AVPFMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AVPFMode.html",
+          "hash": "oV4HOio6aCjWcQDLifoqdA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Account.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Account.html",
+          "hash": "66fuk4fRMwaN+Ln/ynTT8w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreator.html",
+          "hash": "A7qFK8RwByPxzSsNdJvtnw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorActivationCodeStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorActivationCodeStatus.html",
+          "hash": "stH3N1tig5gLuRqnEOXKeQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorAlgoStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorAlgoStatus.html",
+          "hash": "nBfEjXA/8NfR+31WtyLS5w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorBackend.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorBackend.html",
+          "hash": "GmUD/i8qwnMk+NYkbK9thw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorDomainStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorDomainStatus.html",
+          "hash": "5eXiK3tQXnfvdOI7TxOw9Q=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorEmailStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorEmailStatus.html",
+          "hash": "hwbjj9V6Aj2TDF+EsE44Gg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorLanguageStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorLanguageStatus.html",
+          "hash": "p30jx4lRqfDx/uG0JjqOKg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorListener.OnActivateAccountDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorListener.OnActivateAccountDelegate.html",
+          "hash": "tAqWRsrUtOUiftTCtR509Q=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorListener.OnActivateAliasDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorListener.OnActivateAliasDelegate.html",
+          "hash": "N7b5PkSsci+Xhu9d1GskYw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorListener.OnCreateAccountDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorListener.OnCreateAccountDelegate.html",
+          "hash": "DBitWN5QTDLDADookQV5Yw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorListener.OnIsAccountActivatedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorListener.OnIsAccountActivatedDelegate.html",
+          "hash": "JdZ7epL8W5miem6xnmO1cg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorListener.OnIsAccountExistDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorListener.OnIsAccountExistDelegate.html",
+          "hash": "yOINW9VilgDKUGtk5x2xpw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorListener.OnIsAccountLinkedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorListener.OnIsAccountLinkedDelegate.html",
+          "hash": "Epqstxzfcep9PIQOopHI5g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorListener.OnIsAliasUsedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorListener.OnIsAliasUsedDelegate.html",
+          "hash": "0syI/iDUZgz8H12kfHddpg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorListener.OnLinkAccountDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorListener.OnLinkAccountDelegate.html",
+          "hash": "oVHQ8Y0QOLtDJqIxdRT5SA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorListener.OnLoginLinphoneAccountDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorListener.OnLoginLinphoneAccountDelegate.html",
+          "hash": "OkLteig3JjvC5uL1sTmA2g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorListener.OnRecoverAccountDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorListener.OnRecoverAccountDelegate.html",
+          "hash": "Ywft9hO/eZCBPar02x6ByA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorListener.OnSendTokenDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorListener.OnSendTokenDelegate.html",
+          "hash": "53BTotHTzxkstinynmaW4g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorListener.OnUpdateAccountDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorListener.OnUpdateAccountDelegate.html",
+          "hash": "LNxD1Iwtq8QM9eo2lqIWmw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorListener.html",
+          "hash": "OA76Fx9AQDJgI/GU7NLuKg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorPasswordStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorPasswordStatus.html",
+          "hash": "yOCxFWmNtSeSckAsvNKykg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorPhoneNumberStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorPhoneNumberStatus.html",
+          "hash": "KXfTl1ATJSQDPCsSSxQZNg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorStatus.html",
+          "hash": "TNEj2PbHdhUwCb3sslM4jQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorTransportStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorTransportStatus.html",
+          "hash": "ugYdQZuMGwptlV3QLSBeQw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountCreatorUsernameStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountCreatorUsernameStatus.html",
+          "hash": "j84hw4qG28KS1h0INU2+sQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountListener.OnRegistrationStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountListener.OnRegistrationStateChangedDelegate.html",
+          "hash": "gApSoIrA8FxkwOpoVg3Ceg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountListener.html",
+          "hash": "h/EeuP9jTcx5wJUzrKMltQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AccountParams.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AccountParams.html",
+          "hash": "/ByvtJI+4DAwl4WihRU0Gg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Address.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Address.html",
+          "hash": "ZdIWJdV8L/3bEolf0IxHlA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AddressFamily.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AddressFamily.html",
+          "hash": "bqpMrLhdsC2KUrFx3X1Dmg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AudioDevice.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AudioDevice.html",
+          "hash": "8L2+oy7qz5JdVVbAhplqCQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AudioDeviceCapabilities.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AudioDeviceCapabilities.html",
+          "hash": "fk62jph/2ZtPnoemxoFSBQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AudioDeviceType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AudioDeviceType.html",
+          "hash": "kPG7aswN5hxgbmOLhm5jMw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AuthInfo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AuthInfo.html",
+          "hash": "+/3FIxtEKPwW7b+axNhfQg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.AuthMethod.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.AuthMethod.html",
+          "hash": "ZGisgmWODwvymn7Sb6yQBQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Buffer.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Buffer.html",
+          "hash": "nGAoGIDTxMUdSFh/vE16+g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Call.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Call.html",
+          "hash": "xIBe0IXeQySYfQfQRKbwLA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallDir.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallDir.html",
+          "hash": "hZUu1yDIDJUxbmwlz6uSXA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnAckProcessingDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnAckProcessingDelegate.html",
+          "hash": "LION530kbxNx8sl+LRGCxQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnAudioDeviceChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnAudioDeviceChangedDelegate.html",
+          "hash": "ybBi4H3p1fl1NM7f7jd1vw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnCameraNotWorkingDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnCameraNotWorkingDelegate.html",
+          "hash": "aWz5rKkoboIr59p1NP2Bhw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnDtmfReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnDtmfReceivedDelegate.html",
+          "hash": "OR6WG6sZGjZxWUtMhVqzaw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnEncryptionChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnEncryptionChangedDelegate.html",
+          "hash": "WiD++mTe8YxoY0TDj1H4/Q=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnGoclearAckSentDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnGoclearAckSentDelegate.html",
+          "hash": "XXdvEbFz63XCbvS9SUPjqQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnInfoMessageReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnInfoMessageReceivedDelegate.html",
+          "hash": "VyZ7a8e9FlNOrNr57I+k4g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnNextVideoFrameDecodedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnNextVideoFrameDecodedDelegate.html",
+          "hash": "T+OPEL1zpzuaA1RSbV0ypA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnRemoteRecordingDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnRemoteRecordingDelegate.html",
+          "hash": "jbXhz5qNq6k6/ajgqdwjaw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnSnapshotTakenDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnSnapshotTakenDelegate.html",
+          "hash": "auu86gdPtpSgB2OQDDohyw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnStateChangedDelegate.html",
+          "hash": "EkBNo3M3Y/KV+oP4mVjTeg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnStatsUpdatedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnStatsUpdatedDelegate.html",
+          "hash": "2GvsZJ/tbMPqR6jqcsJfIA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnTmmbrReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnTmmbrReceivedDelegate.html",
+          "hash": "7A01GbbywfkENnLG+hn96g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.OnTransferStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.OnTransferStateChangedDelegate.html",
+          "hash": "fZ4lUER+2OWiHIYlpEc8qA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallListener.html",
+          "hash": "h62DaJIvt/3NbuGpLQykgQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallLog.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallLog.html",
+          "hash": "ctn8P7e/Ykk8hs6yX6cgUA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallParams.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallParams.html",
+          "hash": "O/l0G3ekPnu3mZvR9Kh3FA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallState.html",
+          "hash": "P7zmwHJu54PD2g2Yd8lbTw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallStats.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallStats.html",
+          "hash": "8lZ3sZl0LcTDp0hDIgKA3w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CallStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CallStatus.html",
+          "hash": "57K0IV44ebZ5T6AX9W4Z/Q=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatMessage.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatMessage.html",
+          "hash": "Nkj9pQxpBVFwHe1Iap2yKw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatMessageDirection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatMessageDirection.html",
+          "hash": "K/I4dYCQwqLCHa33KMQ7gg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatMessageListener.OnEphemeralMessageDeletedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatMessageListener.OnEphemeralMessageDeletedDelegate.html",
+          "hash": "sWqGaP4TuXjra313E170dg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatMessageListener.OnEphemeralMessageTimerStartedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatMessageListener.OnEphemeralMessageTimerStartedDelegate.html",
+          "hash": "NGEeamygPKCcZjx0N2/HBw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatMessageListener.OnFileTransferProgressIndicationDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatMessageListener.OnFileTransferProgressIndicationDelegate.html",
+          "hash": "MBYTbuVP/HFvLQ+U6XAhBQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatMessageListener.OnFileTransferRecvDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatMessageListener.OnFileTransferRecvDelegate.html",
+          "hash": "fSv4S6pttRMm9zS01v8uYA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatMessageListener.OnFileTransferSendChunkDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatMessageListener.OnFileTransferSendChunkDelegate.html",
+          "hash": "wn5kBhI0OoF+HzaE3LigBA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatMessageListener.OnFileTransferSendDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatMessageListener.OnFileTransferSendDelegate.html",
+          "hash": "AhEZ19cWOS/epLIZNAZZNA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatMessageListener.OnMsgStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatMessageListener.OnMsgStateChangedDelegate.html",
+          "hash": "CwY4jbEPcYYW+o510zJYTQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatMessageListener.OnParticipantImdnStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatMessageListener.OnParticipantImdnStateChangedDelegate.html",
+          "hash": "oBRCKHpFidoT1BEzxRQtUA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatMessageListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatMessageListener.html",
+          "hash": "fcHMNceeBqKfOkJfw3W+1g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatMessageState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatMessageState.html",
+          "hash": "8dK4uN9mVgeBrqwd1pjVwA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoom.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoom.html",
+          "hash": "R8XtZbrUowvVcsaRTOrruA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomBackend.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomBackend.html",
+          "hash": "hKmRVGkpUG58G6SW4vQ+XA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomCapabilities.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomCapabilities.html",
+          "hash": "LHPHxiqhyLQnhcVRuXAFbw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomEncryptionBackend.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomEncryptionBackend.html",
+          "hash": "+WKs0qMtH1RBfVBFTkn3dA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomEphemeralMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomEphemeralMode.html",
+          "hash": "rR5AQBhj0vwImFf5Bkvk4w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnChatMessageParticipantImdnStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnChatMessageParticipantImdnStateChangedDelegate.html",
+          "hash": "85JLhxN76faJCls8oBeoBQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnChatMessageReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnChatMessageReceivedDelegate.html",
+          "hash": "UXyYI6mx0GhChdrbqf4QOg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnChatMessageSendingDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnChatMessageSendingDelegate.html",
+          "hash": "WakcrFqKxs4oPDgLDqklwQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnChatMessageSentDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnChatMessageSentDelegate.html",
+          "hash": "YL7fYZ1kWfJTMlnU2dFcag=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnChatMessageShouldBeStoredDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnChatMessageShouldBeStoredDelegate.html",
+          "hash": "CnaA9SZd1Za8Zawz53Tsaw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnChatMessagesReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnChatMessagesReceivedDelegate.html",
+          "hash": "ZpaBvvQgmvBQE3uU3QZVFw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnConferenceAddressGenerationDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnConferenceAddressGenerationDelegate.html",
+          "hash": "dA4WDIJZFCTRrhg29zs3gw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnConferenceJoinedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnConferenceJoinedDelegate.html",
+          "hash": "cIvNje5m1eAGbJLTRD9wNQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnConferenceLeftDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnConferenceLeftDelegate.html",
+          "hash": "86yZv3pmnL3V5a64sXXjaQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnEphemeralEventDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnEphemeralEventDelegate.html",
+          "hash": "73RU/6wuEazkViTzHMVv3w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnEphemeralMessageDeletedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnEphemeralMessageDeletedDelegate.html",
+          "hash": "drwptJEGxgKfPMCOco7hjQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnEphemeralMessageTimerStartedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnEphemeralMessageTimerStartedDelegate.html",
+          "hash": "29dYfLezhJuQ7AQAZrSaTQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnIsComposingReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnIsComposingReceivedDelegate.html",
+          "hash": "mcby3LV1+Bt/luMbalJXgQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnMessageReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnMessageReceivedDelegate.html",
+          "hash": "r48OkA5eFGBWG5rko8sEMw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnMessagesReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnMessagesReceivedDelegate.html",
+          "hash": "m9ir6XP7xlwWVUGz5kaWtA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnNewEventDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnNewEventDelegate.html",
+          "hash": "RGDOVl8FOzuUMBLx3H3DXw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnNewEventsDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnNewEventsDelegate.html",
+          "hash": "pzEFtp5ZpYj4gXOYmjw1lg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnParticipantAddedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnParticipantAddedDelegate.html",
+          "hash": "iSW1LvEdfXSplKZBRGSRdA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnParticipantAdminStatusChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnParticipantAdminStatusChangedDelegate.html",
+          "hash": "yoAN5VojS9mJ8Hd+yMtf8w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnParticipantDeviceAddedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnParticipantDeviceAddedDelegate.html",
+          "hash": "X+DK7lKCaLHmVrVwe1mSiw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnParticipantDeviceMediaAvailabilityChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnParticipantDeviceMediaAvailabilityChangedDelegate.html",
+          "hash": "/lAYGNOVC2S6WiV9VR+Gng=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnParticipantDeviceRemovedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnParticipantDeviceRemovedDelegate.html",
+          "hash": "0O0QFlmFwdvL+CrMkcV3qg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnParticipantDeviceStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnParticipantDeviceStateChangedDelegate.html",
+          "hash": "npAeJD/wUDp42dDM76FbTw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnParticipantRegistrationSubscriptionRequestedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnParticipantRegistrationSubscriptionRequestedDelegate.html",
+          "hash": "olMXETDHgJBNVR8oFDbM4w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnParticipantRegistrationUnsubscriptionRequestedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnParticipantRegistrationUnsubscriptionRequestedDelegate.html",
+          "hash": "i+u9FCN965FQ3g3SePnrgg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnParticipantRemovedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnParticipantRemovedDelegate.html",
+          "hash": "uihpGe6TvPdnWg68vp9djA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnSecurityEventDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnSecurityEventDelegate.html",
+          "hash": "N1QbK/I5LF7D4BC4f81gBw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnStateChangedDelegate.html",
+          "hash": "i2fZDPjD8SSoOja8wbomKQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnSubjectChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnSubjectChangedDelegate.html",
+          "hash": "n7/nGQJuN8lGLfOlheG6CQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.OnUndecryptableMessageReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.OnUndecryptableMessageReceivedDelegate.html",
+          "hash": "LRBUbou4vLy9OHCKcvgSNw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomListener.html",
+          "hash": "E6p/i27XBAkHGT52ECo5xg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomParams.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomParams.html",
+          "hash": "Jg+5t8hLNR1aarBYLDKFfw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomSecurityLevel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomSecurityLevel.html",
+          "hash": "odoFBNdjVNwtapH8aq9aqA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ChatRoomState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ChatRoomState.html",
+          "hash": "0TxkCI3uVW0cZHycq6VdYg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Conference.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Conference.html",
+          "hash": "dvIV7zYqvF94aL/8qrjmvg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceInfo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceInfo.html",
+          "hash": "d1euHob9jOd6NhzNdYbM5A=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceInfoState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceInfoState.html",
+          "hash": "bJDjCaeyn8UtDSD1uD1k7g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceJoiningMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceJoiningMode.html",
+          "hash": "7df5Vqua/0dcmHo+MoXFKQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceLayout.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceLayout.html",
+          "hash": "Q4vrYmyjSonVvtlnCzpvLA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnActiveSpeakerParticipantDeviceDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnActiveSpeakerParticipantDeviceDelegate.html",
+          "hash": "V4reGia82z7bG5iyDHzHQQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnAudioDeviceChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnAudioDeviceChangedDelegate.html",
+          "hash": "qGdsnGdAfLGsgSIgyS+cBA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnAvailableMediaChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnAvailableMediaChangedDelegate.html",
+          "hash": "pcN1/pYC36GVDXvEkdcV3Q=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnParticipantAddedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnParticipantAddedDelegate.html",
+          "hash": "W1tCTMM1DkOG0/Rma6T90g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnParticipantAdminStatusChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnParticipantAdminStatusChangedDelegate.html",
+          "hash": "7LyPyEpmPsxjnq5U6mlFZQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceAddedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceAddedDelegate.html",
+          "hash": "P4jMuJLHokYvMK1BdBnUdQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceIsMutedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceIsMutedDelegate.html",
+          "hash": "fQBtj81PqE54vabqcAwH8Q=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceIsSpeakingChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceIsSpeakingChangedDelegate.html",
+          "hash": "eBzKhP+y+ROYAaT3DIjmbg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceMediaAvailabilityChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceMediaAvailabilityChangedDelegate.html",
+          "hash": "80WKQqn1D+vceanzER+5zw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceMediaCapabilityChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceMediaCapabilityChangedDelegate.html",
+          "hash": "nh5KxqtmMzxPVKdTvAFk4w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceRemovedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceRemovedDelegate.html",
+          "hash": "fVL6TGXmZ/uKM3MW3MymdQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnParticipantDeviceStateChangedDelegate.html",
+          "hash": "zvi3W9Jw5QN4hrjtbOEyDw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnParticipantRemovedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnParticipantRemovedDelegate.html",
+          "hash": "Zpf5N65EZTJAsxWOVhAmNg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnStateChangedDelegate.html",
+          "hash": "l9xsd0+jfCCTENW3GTeY6Q=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.OnSubjectChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.OnSubjectChangedDelegate.html",
+          "hash": "VledGGqbMDRQLw6cwXAVvA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceListener.html",
+          "hash": "0BLu5KqY3f2co7QF2JGtgA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceParams.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceParams.html",
+          "hash": "2Cd2voIRKU7wLzNIWk7Tjw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceParticipantListType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceParticipantListType.html",
+          "hash": "AQZaNL7k1oIJ3yeWQrt4Gg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceScheduler.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceScheduler.html",
+          "hash": "O8oCTtBXnUp+GUK0GsivGA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceSchedulerListener.OnInvitationsSentDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceSchedulerListener.OnInvitationsSentDelegate.html",
+          "hash": "hksDEqRBuyECS/AgYA19vg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceSchedulerListener.OnStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceSchedulerListener.OnStateChangedDelegate.html",
+          "hash": "rRxuyC6ORJGz8tc1E3UPGg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceSchedulerListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceSchedulerListener.html",
+          "hash": "KhkkqIHJdt3dr2Dz20TwnQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceSchedulerState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceSchedulerState.html",
+          "hash": "/LknaHLS+nXymvG5YWpElA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConferenceState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConferenceState.html",
+          "hash": "mLlrZwWTk6AMnGZ3QbuGLw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Config.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Config.html",
+          "hash": "guE6RIPBon/ZvAOic5Pypw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConfiguringState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConfiguringState.html",
+          "hash": "SMSazQab0QPHY99CF47GwA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ConsolidatedPresence.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ConsolidatedPresence.html",
+          "hash": "DSzjfyhg+KM04srQKNpOag=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Content.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Content.html",
+          "hash": "1N6oUvhDEXjonu2klwAzgg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Core.MSOglContextInfo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Core.MSOglContextInfo.html",
+          "hash": "lQHu7TNCi4VgHvEZpMqgPA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Core.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Core.html",
+          "hash": "vkKZrYUq9Tije4zMWFMcRA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnAccountRegistrationStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnAccountRegistrationStateChangedDelegate.html",
+          "hash": "jpULuiWLbnrPbe2XkXIpnA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnAudioDeviceChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnAudioDeviceChangedDelegate.html",
+          "hash": "IftFsTRpkV4+cdqFGq2mcQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnAudioDevicesListUpdatedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnAudioDevicesListUpdatedDelegate.html",
+          "hash": "wFsOE1ThlL7ZdFZxUBiy3g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnAuthenticationRequestedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnAuthenticationRequestedDelegate.html",
+          "hash": "sKcQVXdRs44MiO/GwW1whA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnBuddyInfoUpdatedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnBuddyInfoUpdatedDelegate.html",
+          "hash": "xjk1FoA8Ww3X5phQcoUcew=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnCallCreatedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnCallCreatedDelegate.html",
+          "hash": "p+NXQl1C1e5xlwu7eSI+Kw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnCallEncryptionChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnCallEncryptionChangedDelegate.html",
+          "hash": "NQKsLdeL5UcAUbvkTL2CIQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnCallGoclearAckSentDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnCallGoclearAckSentDelegate.html",
+          "hash": "BnaC9hQjmZOquazOl/e6XQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnCallIdUpdatedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnCallIdUpdatedDelegate.html",
+          "hash": "FTxIbk3+ZfRUWm6wasEQjQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnCallLogUpdatedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnCallLogUpdatedDelegate.html",
+          "hash": "6b8fFL7lWIyxKeTIwjphbw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnCallStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnCallStateChangedDelegate.html",
+          "hash": "0XuT4VMwOosM5abSZcD2LA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnCallStatsUpdatedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnCallStatsUpdatedDelegate.html",
+          "hash": "juEzynScr+yLF5aDBacqpQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnChatRoomEphemeralMessageDeletedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnChatRoomEphemeralMessageDeletedDelegate.html",
+          "hash": "pq8BDuaRR/Mftd1OO1kGVg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnChatRoomReadDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnChatRoomReadDelegate.html",
+          "hash": "fg5UAWAc+aejKJEsR5SeXQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnChatRoomStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnChatRoomStateChangedDelegate.html",
+          "hash": "AO1aNEUc8onJ1l8bHQVQmw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnChatRoomSubjectChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnChatRoomSubjectChangedDelegate.html",
+          "hash": "RC814pZ74IR/Zxoay5CSRA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnConferenceInfoReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnConferenceInfoReceivedDelegate.html",
+          "hash": "tuaCfsBdKXjbp/7Zhjv+lA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnConferenceStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnConferenceStateChangedDelegate.html",
+          "hash": "GmiTbeteuwAjSPsTxYFhgQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnConfiguringStatusDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnConfiguringStatusDelegate.html",
+          "hash": "5Zq+BOnBIMjQ85/IV31dtg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnDtmfReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnDtmfReceivedDelegate.html",
+          "hash": "Nuxpry2eQIB0kvW2VkFByw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnEcCalibrationAudioInitDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnEcCalibrationAudioInitDelegate.html",
+          "hash": "D2zsIKFhFU14mw5HCtcDew=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnEcCalibrationAudioUninitDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnEcCalibrationAudioUninitDelegate.html",
+          "hash": "2SK3lhtNqewQo/4I4emNdw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnEcCalibrationResultDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnEcCalibrationResultDelegate.html",
+          "hash": "Q+zaTqcFTYFKxZi6VXlX1g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnFirstCallStartedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnFirstCallStartedDelegate.html",
+          "hash": "UOtkUW2GR5mNev66Fm1nBw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnFriendListCreatedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnFriendListCreatedDelegate.html",
+          "hash": "VAP679tie14S7KCYUv+JAg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnFriendListRemovedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnFriendListRemovedDelegate.html",
+          "hash": "Eok3hX4adPEtasU9oFDabg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnGlobalStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnGlobalStateChangedDelegate.html",
+          "hash": "k1TqmRDFypfCe3f0c59Nkg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnImeeUserRegistrationDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnImeeUserRegistrationDelegate.html",
+          "hash": "aiB3A63HIz6G1isI6o4kHw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnInfoReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnInfoReceivedDelegate.html",
+          "hash": "59NWd9veCFRqDfu6ZMIgEw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnIsComposingReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnIsComposingReceivedDelegate.html",
+          "hash": "KDFOYvdIxc5JImwCcyW1nQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnLastCallEndedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnLastCallEndedDelegate.html",
+          "hash": "0sUz0ESVMKcjWRpuHG+/gw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnLogCollectionUploadProgressIndicationDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnLogCollectionUploadProgressIndicationDelegate.html",
+          "hash": "6uxyujH41ML2WuFpRzehew=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnLogCollectionUploadStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnLogCollectionUploadStateChangedDelegate.html",
+          "hash": "0lwj393xbq+9XZYnxrjGMg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnMessageReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnMessageReceivedDelegate.html",
+          "hash": "n4E3eHHuE7MDw1a0WGrx+A=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnMessageReceivedUnableDecryptDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnMessageReceivedUnableDecryptDelegate.html",
+          "hash": "U1SAyvT11KECx4vvQtHhAw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnMessageSentDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnMessageSentDelegate.html",
+          "hash": "Et8JFk4eOinJNEQ+QKfl4Q=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnMessagesReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnMessagesReceivedDelegate.html",
+          "hash": "UEVP8AjKSy9XxOsG6irQnA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnNetworkReachableDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnNetworkReachableDelegate.html",
+          "hash": "J/xZPFoMH6GHhcbw1AH4kw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnNewSubscriptionRequestedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnNewSubscriptionRequestedDelegate.html",
+          "hash": "eF1X/Zi4oylo80R9XgFPzg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnNotifyPresenceReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnNotifyPresenceReceivedDelegate.html",
+          "hash": "7383PGEXSaMvyOZpLqX4ug=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnNotifyPresenceReceivedForUriOrTelDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnNotifyPresenceReceivedForUriOrTelDelegate.html",
+          "hash": "qfDjFi+1DxN0HPkdpHnj/g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnNotifyReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnNotifyReceivedDelegate.html",
+          "hash": "Gxm9v13HopxKJ90uuZovfw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnNotifySentDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnNotifySentDelegate.html",
+          "hash": "TJ6DidezRRVCFuOepCeEEw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnPublishStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnPublishStateChangedDelegate.html",
+          "hash": "PnrH4Sj0P2OOy8klsGGfFw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnPushNotificationReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnPushNotificationReceivedDelegate.html",
+          "hash": "SqONz3OIaZwXzi4CQolxuQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnQrcodeFoundDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnQrcodeFoundDelegate.html",
+          "hash": "zMrjedrgf3/EdeB1KWqvyg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnReferReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnReferReceivedDelegate.html",
+          "hash": "6gZn81jWu4AVw7D1cwwiDQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnRegistrationStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnRegistrationStateChangedDelegate.html",
+          "hash": "B7eir8wkTYbxqKbfnpTeDA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnSubscribeReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnSubscribeReceivedDelegate.html",
+          "hash": "KJifGaNB2z46FjqG/YJKrQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnSubscriptionStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnSubscriptionStateChangedDelegate.html",
+          "hash": "Y+dUcDUTOzVET2vEQ1K9zw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnTransferStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnTransferStateChangedDelegate.html",
+          "hash": "pbtbNIzVKXQEw35gUhxHgw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.OnVersionUpdateCheckResultReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.OnVersionUpdateCheckResultReceivedDelegate.html",
+          "hash": "YonE1uPtj8lxJ6S2apOWpA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreListener.html",
+          "hash": "krM8dSTECnxrAL1SA0mKMQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.CoreLogCollectionUploadState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.CoreLogCollectionUploadState.html",
+          "hash": "azJxjrzs/cklfcXBFrvz1w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.DialPlan.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.DialPlan.html",
+          "hash": "Ga1vaenOC3zys8Ehl+6mpA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.DigestAuthenticationPolicy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.DigestAuthenticationPolicy.html",
+          "hash": "SsIxweQLyRvZg+EJZZeE/Q=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.EcCalibratorStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.EcCalibratorStatus.html",
+          "hash": "HDhwe7zIrfw9CmvLZMD59g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ErrorInfo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ErrorInfo.html",
+          "hash": "AD8BuADllKqQaLPWGzx47w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Event.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Event.html",
+          "hash": "KqjCXTqqT/YyJvtl8EhiPA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.EventListener.OnNotifyResponseDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.EventListener.OnNotifyResponseDelegate.html",
+          "hash": "vc3YLqPC2D3dRWWAeVn2Fw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.EventListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.EventListener.html",
+          "hash": "1oap62WYFjBQOxyL4nHlXw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.EventLog.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.EventLog.html",
+          "hash": "v7gbyYti1efiRRLMXWBCgA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.EventLogType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.EventLogType.html",
+          "hash": "l2qnuORABvPVCA9hHZxieQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Factory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Factory.html",
+          "hash": "8Fr6DrGaPgw7LjHOfQthvw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Friend.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Friend.html",
+          "hash": "8BLX3f1bFiZHkYdcMNBkqw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.FriendCapability.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.FriendCapability.html",
+          "hash": "t/Pw/7gNZYtnQ+QExSpMMA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.FriendList.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.FriendList.html",
+          "hash": "Q5gAOznL1RthK8BMpno+eQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.FriendListListener.OnContactCreatedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.FriendListListener.OnContactCreatedDelegate.html",
+          "hash": "6Nqq3rC16b+ZT+ewK6/y7Q=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.FriendListListener.OnContactDeletedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.FriendListListener.OnContactDeletedDelegate.html",
+          "hash": "HsUsl9S++aS1V4g64Y3UQw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.FriendListListener.OnContactUpdatedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.FriendListListener.OnContactUpdatedDelegate.html",
+          "hash": "Wy22bzMi2wDZquAVXoz/fQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.FriendListListener.OnPresenceReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.FriendListListener.OnPresenceReceivedDelegate.html",
+          "hash": "vHo/G39XUe6jfiVZbwa4UA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.FriendListListener.OnSyncStatusChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.FriendListListener.OnSyncStatusChangedDelegate.html",
+          "hash": "PQlOOZ404wF9QoLZMkZF6Q=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.FriendListListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.FriendListListener.html",
+          "hash": "D6UdakbYF9V8amHglU+YGA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.FriendListStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.FriendListStatus.html",
+          "hash": "aCZO2sSsq291QaGsiaZQDg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.FriendListSyncStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.FriendListSyncStatus.html",
+          "hash": "R2xxWytuWySNo7n8+5pDfg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.FriendListType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.FriendListType.html",
+          "hash": "NpOpboQYl/CQUT9IbZUBAQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.FriendPhoneNumber.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.FriendPhoneNumber.html",
+          "hash": "3rZMOEkRy4pXcksNJL27nA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.GlobalState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.GlobalState.html",
+          "hash": "83W7YkFDUisPgI2k/oT9ww=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Headers.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Headers.html",
+          "hash": "g3GLon5i6ezBZnmau5IQOw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.IceState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.IceState.html",
+          "hash": "q35u8GCb8Rv6pC9jw7Ll9A=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ImNotifPolicy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ImNotifPolicy.html",
+          "hash": "pSqrDXHfM1lJX4oMEMaaWQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.InfoMessage.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.InfoMessage.html",
+          "hash": "FgcJSvZCDmvwVmR9ZdgwGQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Ldap.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Ldap.html",
+          "hash": "Gzo0v4yyyeLAL/TGU+j20w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LdapAuthMethod.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LdapAuthMethod.html",
+          "hash": "ceXXbQsWCtbbAOfRNGWTdA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LdapCertVerificationMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LdapCertVerificationMode.html",
+          "hash": "WMn9DOyv/3qzGo36dHtpPw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LdapCheck.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LdapCheck.html",
+          "hash": "zr3JBx/Sq9KUkTxdQVUKRw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LdapDebugLevel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LdapDebugLevel.html",
+          "hash": "vUGVBgLsMq2aZI6nPp+weQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LdapParams.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LdapParams.html",
+          "hash": "T4FVFsm3eh+PDhNMxPBT1g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LimeState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LimeState.html",
+          "hash": "Z8k91GorusjzskH5HQFS2w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LinphoneException.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LinphoneException.html",
+          "hash": "t+ZcSNZBzy5thoU8ir5bBg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LinphoneObject.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LinphoneObject.html",
+          "hash": "cOjZIjXhRJB1wSmq21zYVg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LinphoneWrapper.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LinphoneWrapper.html",
+          "hash": "g1nGMVs10Pu4m8V411nksQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LogCollectionState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LogCollectionState.html",
+          "hash": "mNCOeKxPIU3KOddWbh1Cqg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LogLevel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LogLevel.html",
+          "hash": "/wxjAdgFIlkRdTKlym0I2A=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LoggingService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LoggingService.html",
+          "hash": "YzE/KS8+dtUsxGw3Ew2JaQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LoggingServiceListener.OnLogMessageWrittenDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LoggingServiceListener.OnLogMessageWrittenDelegate.html",
+          "hash": "DJFhJHLizmnn9D5osihV3Q=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.LoggingServiceListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.LoggingServiceListener.html",
+          "hash": "ZA2Q9nDRJ+8N/ajv4s1GMw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.MagicSearch.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.MagicSearch.html",
+          "hash": "k+XJBKWrMsg/aENJugRbQw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.MagicSearchAggregation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.MagicSearchAggregation.html",
+          "hash": "DvBvzLBK8HnY9/0/WOmswA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.MagicSearchListener.OnLdapHaveMoreResultsDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.MagicSearchListener.OnLdapHaveMoreResultsDelegate.html",
+          "hash": "xywmeg/21JNpgU1yuPPNkA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.MagicSearchListener.OnSearchResultsReceivedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.MagicSearchListener.OnSearchResultsReceivedDelegate.html",
+          "hash": "R8jOM9VMCkQazo5vq9+oZQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.MagicSearchListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.MagicSearchListener.html",
+          "hash": "zQ9UfXQkEV9YZf0VxOo+Yw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.MagicSearchSource.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.MagicSearchSource.html",
+          "hash": "B3HJQ23NKWFOwO11yVZFiw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.MediaDirection.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.MediaDirection.html",
+          "hash": "IXPlXKpA9Fh/rMJxJiEf0A=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.MediaEncryption.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.MediaEncryption.html",
+          "hash": "fx5wE7Yel5P8oM1zHXyrSQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.MediaResourceMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.MediaResourceMode.html",
+          "hash": "8R7aYIeiVXayAfARr6H/OQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.MediastreamerFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.MediastreamerFactory.html",
+          "hash": "N6JRnNuS6W+V5pZjQXt/Ng=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.NatPolicy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.NatPolicy.html",
+          "hash": "mF6Ja9aQWwZiksdSYyssmQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Participant.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Participant.html",
+          "hash": "sfqpVXp0EiRulxjOSwgGXg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ParticipantDevice.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ParticipantDevice.html",
+          "hash": "+f9AaLysL9P5HmycUdVllw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ParticipantDeviceDisconnectionMethod.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ParticipantDeviceDisconnectionMethod.html",
+          "hash": "mjD1tO88Jk/+mqNPe05KIg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ParticipantDeviceIdentity.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ParticipantDeviceIdentity.html",
+          "hash": "NgGdGN0LiNbpaFYJB21Ciw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ParticipantDeviceJoiningMethod.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ParticipantDeviceJoiningMethod.html",
+          "hash": "kuKfeLzxpNqyfJ7BTenaxQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ParticipantDeviceListener.OnIsMutedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ParticipantDeviceListener.OnIsMutedDelegate.html",
+          "hash": "dkTvYP8dtY8gvtYUigb8yg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ParticipantDeviceListener.OnIsSpeakingChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ParticipantDeviceListener.OnIsSpeakingChangedDelegate.html",
+          "hash": "0SRLl8PCr8ple6WvHuYPNQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ParticipantDeviceListener.OnStateChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ParticipantDeviceListener.OnStateChangedDelegate.html",
+          "hash": "BSt0CQ63kB7FzwdizNGSqQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ParticipantDeviceListener.OnStreamAvailabilityChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ParticipantDeviceListener.OnStreamAvailabilityChangedDelegate.html",
+          "hash": "L64xGqz43b37ilavsNMfjQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ParticipantDeviceListener.OnStreamCapabilityChangedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ParticipantDeviceListener.OnStreamCapabilityChangedDelegate.html",
+          "hash": "x+GqMMGH5cNvuCRakNNFRA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ParticipantDeviceListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ParticipantDeviceListener.html",
+          "hash": "PMfPO8gshfRqAG7jEfEyTA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ParticipantDeviceState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ParticipantDeviceState.html",
+          "hash": "Ng8QRFHytAFelftS56khSw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ParticipantImdnState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ParticipantImdnState.html",
+          "hash": "cv5/msOAvImtEyhBNn9vAA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PayloadType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PayloadType.html",
+          "hash": "vFTcYDeuuq0/yZd4u14GsA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Player.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Player.html",
+          "hash": "+oq01H/XzRz2ibnEQJ6iRg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PlayerListener.OnEofReachedDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PlayerListener.OnEofReachedDelegate.html",
+          "hash": "Ge3Y8WQEguW63cWQ6F8IyA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PlayerListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PlayerListener.html",
+          "hash": "9aN1LfATPoXLB1kL36HrzA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PlayerState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PlayerState.html",
+          "hash": "Y7KOomTR2zllzKmubSi6Pg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PresenceActivity.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PresenceActivity.html",
+          "hash": "Az4ic3C/trLuvrIQeCTcuA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PresenceActivityType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PresenceActivityType.html",
+          "hash": "9ChNWtN3JRU3EoTkZDz3WQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PresenceBasicStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PresenceBasicStatus.html",
+          "hash": "XhhlyzYy/DC9F4qWZhCnVA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PresenceModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PresenceModel.html",
+          "hash": "XEEmA7pajLy8Ahu09eIF/A=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PresenceNote.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PresenceNote.html",
+          "hash": "MY+hpQlxxIPP0F1mRDuwFA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PresencePerson.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PresencePerson.html",
+          "hash": "EqUEATbueTUG8mb+PnJIVw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PresenceService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PresenceService.html",
+          "hash": "iEx03h4VSuirLQESOZkOKQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Privacy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Privacy.html",
+          "hash": "J4mgGRo8NIwKqJQFRJ+E1A=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ProxyConfig.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ProxyConfig.html",
+          "hash": "/UxProx3pKlMGroYZjG2WA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PublishState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PublishState.html",
+          "hash": "hmI6FxNF00WvuD+itv9rCQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PushNotificationConfig.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PushNotificationConfig.html",
+          "hash": "txRK9pKd7c8fyLFnFuHw1w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.PushNotificationMessage.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.PushNotificationMessage.html",
+          "hash": "0DaXRG1mOWnbWGcW0f3eIg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Range.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Range.html",
+          "hash": "3Iugaf+EjASvnDtYN3fHuw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Reason.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Reason.html",
+          "hash": "Y0FERvFNVzqbNmkRNA02nw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Recorder.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Recorder.html",
+          "hash": "b9mqSPwsOCFEtKDjZs9jhA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.RecorderFileFormat.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.RecorderFileFormat.html",
+          "hash": "nMYrNMKhf8WqklGvfXokhA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.RecorderParams.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.RecorderParams.html",
+          "hash": "kcvBBIxa/I7p4WLySGMT5g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.RecorderState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.RecorderState.html",
+          "hash": "jIDANIa/Y0UTBRGDFJM82A=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.RegistrationState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.RegistrationState.html",
+          "hash": "HJRc8WYk2laFsmgmug6EwQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.SearchResult.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.SearchResult.html",
+          "hash": "Pbl86/Hm4yh2A3yOJn4syA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.SecurityEventType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.SecurityEventType.html",
+          "hash": "v/NsDtmaxUjo4ni9lGLRKg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.SessionExpiresRefresher.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.SessionExpiresRefresher.html",
+          "hash": "P4+qXLo7clNEcd1eQAiSpA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.SrtpSuite.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.SrtpSuite.html",
+          "hash": "5iXh+eCnB8bSAdOQHgFSdw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.StreamType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.StreamType.html",
+          "hash": "XJXgbcuAXA1eStDmn4cfBQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.SubscribePolicy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.SubscribePolicy.html",
+          "hash": "sZZVoTHSlb34mPsRMItZ5g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.SubscriptionDir.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.SubscriptionDir.html",
+          "hash": "VH5bhMZ+wnQ2h7+piTOx0w=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.SubscriptionState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.SubscriptionState.html",
+          "hash": "ujunAblOk+cd4NHqsyY/wA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.SupportLevel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.SupportLevel.html",
+          "hash": "DQH38Dp6ncBKCdoKqGR3PQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ToneID.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ToneID.html",
+          "hash": "7rryMGh7oZgnglHvk4hr9Q=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.TransportType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.TransportType.html",
+          "hash": "jX12ucVxSl+VUrEDzcWY0g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Transports.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Transports.html",
+          "hash": "ZDqvMaeV/1I45EZl+C2gdQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Tunnel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Tunnel.html",
+          "hash": "pQTbRUepSyIwvXXfWzPCRQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.TunnelConfig.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.TunnelConfig.html",
+          "hash": "R1Se4gE3YqVkvIOiN9nWjg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.TunnelMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.TunnelMode.html",
+          "hash": "dB8M4GE7hzv/PikV+wOGyg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.UpnpState.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.UpnpState.html",
+          "hash": "ujQGAWAQhSi85gtytRcoQQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.Vcard.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.Vcard.html",
+          "hash": "RQATpUtayaMP04QblnGLOA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.VersionUpdateCheckResult.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.VersionUpdateCheckResult.html",
+          "hash": "mepB6eLsqJ6u9sUrMQ13bw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.VideoActivationPolicy.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.VideoActivationPolicy.html",
+          "hash": "hL9cNinjm9hmZX4AvK5nyQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.VideoDefinition.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.VideoDefinition.html",
+          "hash": "6L+S7IrmxQCHqEyEc8IRDg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.VideoSourceDescriptor.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.VideoSourceDescriptor.html",
+          "hash": "aTGumLD5HbfreZyyuLkZzg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.VideoSourceType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.VideoSourceType.html",
+          "hash": "RGLas0MMKDDKhNFXqrQbqg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.XmlRpcArgType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.XmlRpcArgType.html",
+          "hash": "Uzw4Xm+gQFXxmswTj4k+ow=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.XmlRpcRequest.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.XmlRpcRequest.html",
+          "hash": "TJHRsUDxqj6oLgU+zWT9+g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.XmlRpcRequestListener.OnResponseDelegate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.XmlRpcRequestListener.OnResponseDelegate.html",
+          "hash": "ZoDlfwa0ACUw2yLz2ZufTw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.XmlRpcRequestListener.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.XmlRpcRequestListener.html",
+          "hash": "7GIVMSi7ZCqM4zimcVrZBw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.XmlRpcSession.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.XmlRpcSession.html",
+          "hash": "VIQS4QJ0rUlLMN7buevllw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.XmlRpcStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.XmlRpcStatus.html",
+          "hash": "alzg4m3j+S0VFkiLNol1CQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ZrtpKeyAgreement.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ZrtpKeyAgreement.html",
+          "hash": "wQVDpRrR0pqHkE6HQKRpEA=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.ZrtpPeerStatus.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.ZrtpPeerStatus.html",
+          "hash": "hBIs9BO8dSm7X0MfZWWdZw=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Linphone.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Linphone.html",
+          "hash": "MwqS15rsEyWhdzxESG2Tsg=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "api/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "api/index.html",
+          "hash": "LR8B01+TbfnPR/a5G9Vg7g=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html",
+          "hash": "vbLh0cK3241EPV5MfkBSSQ=="
+        }
+      },
+      "is_incremental": false,
+      "version": ""
+    }
+  ],
+  "incremental_info": [
+    {
+      "status": {
+        "can_incremental": false,
+        "details": "Cannot build incrementally because last build info is missing.",
+        "incrementalPhase": "build",
+        "total_file_count": 0,
+        "skipped_file_count": 0,
+        "full_build_reason_code": "NoAvailableBuildCache"
+      },
+      "processors": {
+        "ConceptualDocumentProcessor": {
+          "can_incremental": false,
+          "incrementalPhase": "build",
+          "total_file_count": 2,
+          "skipped_file_count": 0
+        },
+        "ManagedReferenceDocumentProcessor": {
+          "can_incremental": false,
+          "incrementalPhase": "build",
+          "total_file_count": 322,
+          "skipped_file_count": 0
+        },
+        "TocDocumentProcessor": {
+          "can_incremental": false,
+          "details": "Processor TocDocumentProcessor cannot support incremental build because the processor doesn't implement ISupportIncrementalDocumentProcessor interface.",
+          "incrementalPhase": "build",
+          "total_file_count": 0,
+          "skipped_file_count": 0
+        }
+      }
+    },
+    {
+      "status": {
+        "can_incremental": false,
+        "details": "Cannot support incremental post processing, the reason is: last post processor info is null.",
+        "incrementalPhase": "postProcessing",
+        "total_file_count": 0,
+        "skipped_file_count": 0
+      },
+      "processors": {}
+    }
+  ],
+  "version_info": {},
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

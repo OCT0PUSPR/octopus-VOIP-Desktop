@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['nativemethodmaker',['NativeMethodMaker',['../structjni_1_1_native_method_maker.html',1,'jni']]],
+  ['nativemethodmaker_3c_20r_28jnienv_20_26_2c_20subject_2c_20args_2e_2e_2e_29_2c_20method_20_3e',['NativeMethodMaker&lt; R(JNIEnv &amp;, Subject, Args...), method &gt;',['../structjni_1_1_native_method_maker_3_01_r_07_j_n_i_env_01_6_00_01_subject_00_01_args_8_8_8_08_00_01method_01_4.html',1,'jni']]],
+  ['nativemethodmaker_3c_20r_28t_3a_3a_2a_29_28jnienv_20_26_2c_20subject_2c_20args_2e_2e_2e_29_20const_20_20_3e',['NativeMethodMaker&lt; R(T::*)(JNIEnv &amp;, Subject, Args...) const  &gt;',['../structjni_1_1_native_method_maker_3_01_r_07_t_1_1_5_08_07_j_n_i_env_01_6_00_01_subject_00_01_args_8_8_8_08_01const_01_01_4.html',1,'jni']]],
+  ['nativemethodmaker_3c_20void_28jnienv_20_26_2c_20subject_2c_20args_2e_2e_2e_29_2c_20method_20_3e',['NativeMethodMaker&lt; void(JNIEnv &amp;, Subject, Args...), method &gt;',['../structjni_1_1_native_method_maker_3_01void_07_j_n_i_env_01_6_00_01_subject_00_01_args_8_8_8_08_00_01method_01_4.html',1,'jni']]],
+  ['nativemethodmaker_3c_20void_28t_3a_3a_2a_29_28jnienv_20_26_2c_20subject_2c_20args_2e_2e_2e_29_20const_20_20_3e',['NativeMethodMaker&lt; void(T::*)(JNIEnv &amp;, Subject, Args...) const  &gt;',['../structjni_1_1_native_method_maker_3_01void_07_t_1_1_5_08_07_j_n_i_env_01_6_00_01_subject_00_01_args_8_8_8_08_01const_01_01_4.html',1,'jni']]],
+  ['nativemethodtraits',['NativeMethodTraits',['../structjni_1_1_native_method_traits.html',1,'jni']]],
+  ['nativemethodtraits_3c_20decltype_28_26m_3a_3aoperator_28_29_29_20_3e',['NativeMethodTraits&lt; decltype(&amp;M::operator()) &gt;',['../structjni_1_1_native_method_traits.html',1,'jni']]],
+  ['nativemethodtraits_3c_20m_2c_20std_3a_3aenable_5fif_5ft_3c_20std_3a_3ais_5fclass_3c_20m_20_3e_3a_3avalue_20_3e_20_3e',['NativeMethodTraits&lt; M, std::enable_if_t&lt; std::is_class&lt; M &gt;::value &gt; &gt;',['../structjni_1_1_native_method_traits_3_01_m_00_01std_1_1enable__if__t_3_01std_1_1is__class_3_01_m_01_4_1_1value_01_4_01_4.html',1,'jni']]],
+  ['nativemethodtraits_3c_20r_28_2a_29_28args_2e_2e_2e_29_20_3e',['NativeMethodTraits&lt; R(*)(Args...) &gt;',['../structjni_1_1_native_method_traits_3_01_r_07_5_08_07_args_8_8_8_08_01_4.html',1,'jni']]],
+  ['nativemethodtraits_3c_20r_28args_2e_2e_2e_29_20_3e',['NativeMethodTraits&lt; R(Args...) &gt;',['../structjni_1_1_native_method_traits_3_01_r_07_args_8_8_8_08_01_4.html',1,'jni']]],
+  ['nativemethodtraits_3c_20r_28t_3a_3a_2a_29_28args_2e_2e_2e_29_20_3e',['NativeMethodTraits&lt; R(T::*)(Args...) &gt;',['../structjni_1_1_native_method_traits_3_01_r_07_t_1_1_5_08_07_args_8_8_8_08_01_4.html',1,'jni']]],
+  ['nativemethodtraits_3c_20r_28t_3a_3a_2a_29_28args_2e_2e_2e_29_20const_20_20_3e',['NativeMethodTraits&lt; R(T::*)(Args...) const  &gt;',['../structjni_1_1_native_method_traits_3_01_r_07_t_1_1_5_08_07_args_8_8_8_08_01const_01_01_4.html',1,'jni']]],
+  ['nativepeerfunctionpointermethod',['NativePeerFunctionPointerMethod',['../classjni_1_1_native_peer_function_pointer_method.html',1,'jni']]],
+  ['nativepeerfunctionpointermethod_3c_20r_28jnienv_20_26_2c_20p_20_26_2c_20args_2e_2e_2e_29_2c_20method_20_3e',['NativePeerFunctionPointerMethod&lt; R(JNIEnv &amp;, P &amp;, Args...), method &gt;',['../classjni_1_1_native_peer_function_pointer_method_3_01_r_07_j_n_i_env_01_6_00_01_p_01_6_00_01_args_8_8_8_08_00_01method_01_4.html',1,'jni']]],
+  ['nativepeerhelper',['NativePeerHelper',['../structjni_1_1_native_peer_helper.html',1,'jni']]],
+  ['nativepeerhelper_3c_20peer_2c_20tagtype_2c_20std_3a_3aunique_5fptr_3c_20peer_20_3e_28jnienv_20_26_2c_20args_2e_2e_2e_29_20_3e',['NativePeerHelper&lt; Peer, TagType, std::unique_ptr&lt; Peer &gt;(JNIEnv &amp;, Args...) &gt;',['../structjni_1_1_native_peer_helper_3_01_peer_00_01_tag_type_00_01std_1_1unique__ptr_3_01_peer_01_4787b26d19b131a5f1f383bf88d9ca593.html',1,'jni']]],
+  ['nativepeerlambdamethod',['NativePeerLambdaMethod',['../classjni_1_1_native_peer_lambda_method.html',1,'jni']]],
+  ['nativepeerlambdamethod_3c_20l_2c_20r_28l_3a_3a_2a_29_28jnienv_20_26_2c_20p_20_26_2c_20args_2e_2e_2e_29_20const_20_20_3e',['NativePeerLambdaMethod&lt; L, R(L::*)(JNIEnv &amp;, P &amp;, Args...) const  &gt;',['../classjni_1_1_native_peer_lambda_method_3_01_l_00_01_r_07_l_1_1_5_08_07_j_n_i_env_01_6_00_01_p_01a19b960fb06ccfaa618520347132b615.html',1,'jni']]],
+  ['nativepeermemberfunctionmethod',['NativePeerMemberFunctionMethod',['../classjni_1_1_native_peer_member_function_method.html',1,'jni']]],
+  ['nativepeermemberfunctionmethod_3c_20r_28p_3a_3a_2a_29_28jnienv_20_26_2c_20args_2e_2e_2e_29_2c_20method_20_3e',['NativePeerMemberFunctionMethod&lt; R(P::*)(JNIEnv &amp;, Args...), method &gt;',['../classjni_1_1_native_peer_member_function_method_3_01_r_07_p_1_1_5_08_07_j_n_i_env_01_6_00_01_args_8_8_8_08_00_01method_01_4.html',1,'jni']]],
+  ['nulldeleter',['NullDeleter',['../structjni_1_1_null_deleter.html',1,'jni']]],
+  ['numbertag',['NumberTag',['../structjni_1_1_number_tag.html',1,'jni']]]
+];

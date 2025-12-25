@@ -25,6 +25,10 @@ export OBJCFLAGS="@EP_OBJCFLAGS@"
 export LDFLAGS="@EP_LDFLAGS@"
 
 export PATH="$PATH:@AUTOTOOLS_PROGRAM_PATH@"
+# Ensure MSYS2 tools are available (for Windows builds)
+if [ -d "/c/msys64/mingw64/bin" ]; then
+	export PATH="$PATH:/c/msys64/mingw64/bin:/c/msys64/usr/bin"
+fi
 
 cd "@EP_BUILD_DIR@"
 @EP_MAKE_ENV@ make @EP_MAKEFILE_PATH@ @EP_INSTALL_TARGET@ V=@AUTOTOOLS_VERBOSE_MAKEFILE@ @EP_MAKE_OPTIONS@

@@ -1,0 +1,20 @@
+var searchData=
+[
+  ['lime',['Lime',['../classlime_1_1_lime.html',1,'lime']]],
+  ['lime_5fffi_5fdata_5fstruct',['lime_ffi_data_struct',['../structlime__ffi__data__struct.html',1,'']]],
+  ['lime_5fffi_5frecipientdata_5ft',['lime_ffi_RecipientData_t',['../structlime__ffi___recipient_data__t.html',1,'']]],
+  ['lime_5fmanager_5fstruct',['lime_manager_struct',['../structlime__manager__struct.html',1,'']]],
+  ['limecallbackreturn',['LimeCallbackReturn',['../enumorg_1_1linphone_1_1lime_1_1_lime_callback_return.html',1,'org::linphone::lime']]],
+  ['limecurveid',['LimeCurveId',['../enumorg_1_1linphone_1_1lime_1_1_lime_curve_id.html',1,'org::linphone::lime']]],
+  ['limeencryptionpolicy',['LimeEncryptionPolicy',['../enumorg_1_1linphone_1_1lime_1_1_lime_encryption_policy.html',1,'org::linphone::lime']]],
+  ['limeexception',['LimeException',['../classorg_1_1linphone_1_1lime_1_1_lime_exception.html',1,'org::linphone::lime']]],
+  ['limegeneric',['LimeGeneric',['../classlime_1_1_lime_generic.html',1,'lime']]],
+  ['limemanager',['LimeManager',['../classlime_1_1_lime_manager.html',1,'lime']]],
+  ['limemanager',['LimeManager',['../classorg_1_1linphone_1_1lime_1_1_lime_manager.html',1,'org::linphone::lime']]],
+  ['limeoutputbuffer',['LimeOutputBuffer',['../classorg_1_1linphone_1_1lime_1_1_lime_output_buffer.html',1,'org::linphone::lime']]],
+  ['limepeerdevicestatus',['LimePeerDeviceStatus',['../enumorg_1_1linphone_1_1lime_1_1_lime_peer_device_status.html',1,'org::linphone::lime']]],
+  ['limeposttox3dh',['LimePostToX3DH',['../interfaceorg_1_1linphone_1_1lime_1_1_lime_post_to_x3_d_h.html',1,'org::linphone::lime']]],
+  ['limestatuscallback',['LimeStatusCallback',['../interfaceorg_1_1linphone_1_1lime_1_1_lime_status_callback.html',1,'org::linphone::lime']]],
+  ['localframedeleter',['LocalFrameDeleter',['../structjni_1_1_local_frame_deleter.html',1,'jni']]],
+  ['longtag',['LongTag',['../structjni_1_1_long_tag.html',1,'jni']]]
+];

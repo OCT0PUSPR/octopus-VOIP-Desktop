@@ -1,0 +1,18 @@
+var searchData=
+[
+  ['uniquearrayelements',['UniqueArrayElements',['../namespacejni.html#a03149cbcb686e3f5e7d69e50ed0909af',1,'jni']]],
+  ['uniqueenv',['UniqueEnv',['../namespacejni.html#a67542fab8bc315c979ab295f754ceed2',1,'jni']]],
+  ['uniqueglobalref',['UniqueGlobalRef',['../namespacejni.html#ac5b87a53e8aa213bfdf5fc220400b1c2',1,'jni']]],
+  ['uniquelocalframe',['UniqueLocalFrame',['../namespacejni.html#ac13af258d673afbe7dca160f11bc5369',1,'jni']]],
+  ['uniquelocalref',['UniqueLocalRef',['../namespacejni.html#a9f53dfcb68520a0bd5803cc60630d1b9',1,'jni']]],
+  ['uniquemonitor',['UniqueMonitor',['../namespacejni.html#a5d1bc01a809e7b413f72de3c2d1480b3',1,'jni']]],
+  ['uniquepeer',['UniquePeer',['../structjni_1_1_native_peer_helper_3_01_peer_00_01_tag_type_00_01std_1_1unique__ptr_3_01_peer_01_4787b26d19b131a5f1f383bf88d9ca593.html#aab8bba041779ecaf0520eef292faf21f',1,'jni::NativePeerHelper&lt; Peer, TagType, std::unique_ptr&lt; Peer &gt;(JNIEnv &amp;, Args...) &gt;']]],
+  ['uniqueprimitivearraycritical',['UniquePrimitiveArrayCritical',['../namespacejni.html#aabd64ec8e98f20a0c35a6e1fa2782805',1,'jni']]],
+  ['uniquestringchars',['UniqueStringChars',['../namespacejni.html#a13e6189f099b3fd8c8cfcf6aeb24bc76',1,'jni']]],
+  ['uniquestringcritical',['UniqueStringCritical',['../namespacejni.html#a296aa995bf00c0293180e59b9378b3f9',1,'jni']]],
+  ['uniquestringutfchars',['UniqueStringUTFChars',['../namespacejni.html#a7884c338b9dc6a42c4e1661fd7ca8e9d',1,'jni']]],
+  ['uniqueweakglobalref',['UniqueWeakGlobalRef',['../namespacejni.html#a1073cdd9c343f97988be730fd2c0d7e2',1,'jni']]],
+  ['untaggedelementtype',['UntaggedElementType',['../classjni_1_1_array_3_01_object_3_01_the_tag_01_4_01_4.html#a787b30a4bb15215b804644d4d2d2d185',1,'jni::Array&lt; Object&lt; TheTag &gt; &gt;']]],
+  ['untaggedtype',['UntaggedType',['../classjni_1_1_array_3_01_e_00_01std_1_1enable__if__t_3_01_is_primitive_3_01_e_01_4_1_1value_01_4_01_4.html#a6807127f6ff74bf9307e6100f23ae7f8',1,'jni::Array&lt; E, std::enable_if_t&lt; IsPrimitive&lt; E &gt;::value &gt; &gt;::UntaggedType()'],['../classjni_1_1_array_3_01_object_3_01_the_tag_01_4_01_4.html#ab958223e18aab79ba816180b227df03a',1,'jni::Array&lt; Object&lt; TheTag &gt; &gt;::UntaggedType()'],['../classjni_1_1_class.html#aa6fad882dac3703a71c72f217b69a14a',1,'jni::Class::UntaggedType()'],['../classjni_1_1_object.html#ae306f6e429689f6a698635c5f09da1ac',1,'jni::Object::UntaggedType()'],['../structjni_1_1_tag_traits.html#a77763b40e7986ac50b89b693691913b5',1,'jni::TagTraits::UntaggedType()'],['../structjni_1_1_tag_traits_3_01_object_tag_01_4.html#a480f7e1e3db7fe61fdd8a7f9b71c7153',1,'jni::TagTraits&lt; ObjectTag &gt;::UntaggedType()'],['../structjni_1_1_tag_traits_3_01_string_tag_01_4.html#ae1deedd0b23b783558c3d85f111321e6',1,'jni::TagTraits&lt; StringTag &gt;::UntaggedType()'],['../structjni_1_1_tag_traits_3_01_class_tag_01_4.html#a140199c0dd3e204723df79613b9edfa8',1,'jni::TagTraits&lt; ClassTag &gt;::UntaggedType()'],['../structjni_1_1_tag_traits_3_01_array_tag_3_01_e_01_4_00_01std_1_1enable__if__t_3_01_is_primitive_3_01_e_01_4_1_1value_01_4_01_4.html#a0990cb4bf0b5320c086ba96da0a64f5a',1,'jni::TagTraits&lt; ArrayTag&lt; E &gt;, std::enable_if_t&lt; IsPrimitive&lt; E &gt;::value &gt; &gt;::UntaggedType()'],['../structjni_1_1_tag_traits_3_01_array_tag_3_01_object_3_01_tag_01_4_01_4_01_4.html#a13aec8737d5cf45265db450985389740',1,'jni::TagTraits&lt; ArrayTag&lt; Object&lt; Tag &gt; &gt; &gt;::UntaggedType()'],['../classjni_1_1_unique.html#a2a39ca2d4f5bd24ad615b12621d1f2a0',1,'jni::Unique::UntaggedType()'],['../namespacejni.html#a369bf7b4e7a93d6c52e725ce4f7a071b',1,'jni::UntaggedType()']]],
+  ['unwrappedtype',['UnwrappedType',['../namespacejni.html#ac62bafbc83a5c2e465a84e2ab6275c03',1,'jni']]]
+];

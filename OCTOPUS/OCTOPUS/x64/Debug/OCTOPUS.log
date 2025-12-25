@@ -1,0 +1,1340 @@
+﻿   Qt/MSBuild: 3.4.1.0
+   Qt: 6.10.1
+  AccountCore.cpp
+  AccountDeviceCore.cpp
+  AccountDeviceGui.cpp
+  AccountDeviceList.cpp
+  AccountDeviceProxy.cpp
+  AccountGui.cpp
+  AccountList.cpp
+  AccountProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\account\AccountDeviceCore.hpp(24,10): error C1083: Cannot open include file: 'model/account/AccountDeviceModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/account/AccountDeviceGui.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\account\AccountCore.hpp(24,10): error C1083: Cannot open include file: 'model/account/AccountModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/account/AccountGui.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\account\AccountDeviceCore.hpp(24,10): error C1083: Cannot open include file: 'model/account/AccountDeviceModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/account/AccountDeviceList.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\account\AccountCore.hpp(24,10): error C1083: Cannot open include file: 'model/account/AccountModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/account/AccountCore.cpp')
+  
+  CarddavCore.cpp
+  CarddavGui.cpp
+  CarddavList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\account\AccountDeviceCore.hpp(24,10): error C1083: Cannot open include file: 'model/account/AccountDeviceModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/account/AccountDeviceCore.cpp')
+  
+  CarddavProxy.cpp
+  LdapCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\address-books\carddav\CarddavCore.hpp(24,10): error C1083: Cannot open include file: 'model/address-books/carddav/CarddavModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/address-books/carddav/CarddavCore.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\address-books\carddav\CarddavCore.hpp(24,10): error C1083: Cannot open include file: 'model/address-books/carddav/CarddavModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/address-books/carddav/CarddavGui.cpp')
+  
+  LdapGui.cpp
+  LdapList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\address-books\ldap\LdapCore.hpp(24,10): error C1083: Cannot open include file: 'model/address-books/ldap/LdapModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/address-books/ldap/LdapCore.cpp')
+  
+  LdapProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\address-books\ldap\LdapCore.hpp(24,10): error C1083: Cannot open include file: 'model/address-books/ldap/LdapModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/address-books/ldap/LdapGui.cpp')
+  
+  App.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\App.cpp(21,10): error C1083: Cannot open include file: 'tool/LinphoneEnums.hpp': No such file or directory
+  CallHistoryCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\call-history\CallHistoryCore.hpp(24,10): error C1083: Cannot open include file: 'core/conference/ConferenceInfoGui.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/call-history/CallHistoryCore.cpp')
+  
+  CallHistoryGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\call-history\CallHistoryCore.hpp(24,10): error C1083: Cannot open include file: 'core/conference/ConferenceInfoGui.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/call-history/CallHistoryGui.cpp')
+  
+  CallHistoryList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/account/AccountList.cpp')
+  
+  CallHistoryProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\account\AccountProxy.hpp(26,10): error C1083: Cannot open include file: 'core/account/AccountGui.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/account/AccountProxy.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/address-books/carddav/CarddavList.cpp')
+  
+  CallCore.cpp
+  CallGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\call\CallCore.hpp(24,10): error C1083: Cannot open include file: 'core/conference/ConferenceCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/call/CallCore.cpp')
+  
+  CallList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\call\CallCore.hpp(24,10): error C1083: Cannot open include file: 'core/conference/ConferenceCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/call/CallGui.cpp')
+  
+  CallProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\address-books\carddav\CarddavCore.hpp(24,10): error C1083: Cannot open include file: 'model/address-books/carddav/CarddavModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/address-books/carddav/CarddavProxy.cpp')
+  
+  CameraDummy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\camera\CameraDummy.cpp(21,10): error C1083: Cannot open include file: 'QOpenGLFramebufferObject': No such file or directory
+  CameraGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\account\AccountDeviceProxy.hpp(25,10): error C1083: Cannot open include file: 'core/account/AccountDeviceGui.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/account/AccountDeviceProxy.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/address-books/ldap/LdapList.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\camera\CameraGui.cpp(21,10): error C1083: Cannot open include file: 'QOpenGLFramebufferObject': No such file or directory
+  PreviewManager.cpp
+  ChatCore.cpp
+  ChatGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\camera\PreviewManager.cpp(21,10): error C1083: Cannot open include file: 'QOpenGLFramebufferObject': No such file or directory
+  ChatList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\ChatCore.hpp(24,10): error C1083: Cannot open include file: 'core/chat/message/EventLogGui.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/ChatCore.cpp')
+  
+  ChatProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\ChatCore.hpp(24,10): error C1083: Cannot open include file: 'core/chat/message/EventLogGui.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/ChatGui.cpp')
+  
+  ChatMessageFileList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\files\ChatMessageFileList.hpp(24,10): error C1083: Cannot open include file: 'core/chat/ChatCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/files/ChatMessageFileList.cpp')
+  
+  ChatMessageFileProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\files\ChatMessageFileList.hpp(24,10): error C1083: Cannot open include file: 'core/chat/ChatCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/files/ChatMessageFileProxy.cpp')
+  
+  ChatMessageCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\message\EventLogCore.hpp(25,10): error C1083: Cannot open include file: 'core/call-history/CallHistoryCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/message/ChatMessageCore.cpp')
+  
+  ChatMessageGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\message\EventLogCore.hpp(25,10): error C1083: Cannot open include file: 'core/call-history/CallHistoryCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/message/ChatMessageGui.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/call-history/CallHistoryList.cpp')
+  
+  ChatMessageContentCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\message\content\ChatMessageContentCore.hpp(24,10): error C1083: Cannot open include file: 'core/conference/ConferenceInfoCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/message/content/ChatMessageContentCore.cpp')
+  
+  ChatMessageContentGui.cpp
+  ChatMessageContentList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/address-books/ldap/LdapProxy.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\message\content\ChatMessageContentGui.hpp(24,10): error C1083: Cannot open include file: 'core/chat/message/content/ChatMessageContentCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/message/content/ChatMessageContentGui.cpp')
+  
+  ChatMessageContentProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\message\content\ChatMessageContentList.hpp(24,10): error C1083: Cannot open include file: 'core/proxy/ListProxy.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/message/content/ChatMessageContentList.cpp')
+  
+  EventLogCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\message\content\ChatMessageContentList.hpp(24,10): error C1083: Cannot open include file: 'core/proxy/ListProxy.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/message/content/ChatMessageContentProxy.cpp')
+  
+  EventLogGui.cpp
+  EventLogList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\message\ChatMessageCore.hpp(25,10): error C1083: Cannot open include file: 'core/chat/message/content/ChatMessageContentGui.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/message/EventLogCore.cpp')
+  
+  EventLogProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\message\ChatMessageCore.hpp(25,10): error C1083: Cannot open include file: 'core/chat/message/content/ChatMessageContentGui.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/message/EventLogGui.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\message\EventLogList.hpp(24,10): error C1083: Cannot open include file: 'core/proxy/ListProxy.hpp': No such file or directory
+  ImdnStatusList.cpp
+  (compiling source file '../../Linphone/core/chat/message/EventLogList.cpp')
+  
+  ImdnStatusProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\message\EventLogList.hpp(24,10): error C1083: Cannot open include file: 'core/proxy/ListProxy.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/message/EventLogProxy.cpp')
+  
+  ConferenceCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\message\imdn\ImdnStatusProxy.hpp(25,10): error C1083: Cannot open include file: 'core/chat/message/ChatMessageCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/message/imdn/ImdnStatusProxy.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\message\imdn\ImdnStatusList.hpp(24,10): error C1083: Cannot open include file: 'core/chat/message/ChatMessageCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/message/imdn/ImdnStatusList.cpp')
+  
+  ConferenceGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\conference\ConferenceCore.hpp(24,10): error C1083: Cannot open include file: 'core/participant/ParticipantCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/conference/ConferenceCore.cpp')
+  
+  ConferenceInfoCore.cpp
+  ConferenceInfoGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\conference\ConferenceGui.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/conference/ConferenceGui.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\conference\ConferenceInfoGui.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/conference/ConferenceInfoGui.cpp')
+  
+  ConferenceInfoList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\conference\ConferenceInfoCore.hpp(24,10): error C1083: Cannot open include file: 'core/timezone/TimeZone.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/conference/ConferenceInfoCore.cpp')
+  
+  ConferenceInfoProxy.cpp
+  EmojiList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\emoji\EmojiList.hpp(24,10): error C1083: Cannot open include file: 'core/chat/message/ChatMessageCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/emoji/EmojiList.cpp')
+  
+  EmojiModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/call-history/CallHistoryProxy.cpp')
+  
+  EmojiProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/call/CallList.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\emoji\EmojiProxy.hpp(25,10): error C1083: Cannot open include file: 'core/chat/message/ChatMessageCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/emoji/EmojiProxy.cpp')
+  
+  AbstractEventCountNotifier.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\call\CallProxy.hpp(25,10): error C1083: Cannot open include file: 'core/call/CallGui.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/call/CallProxy.cpp')
+  
+  EventCountNotifierSystemTrayIcon.cpp
+  FPSCounter.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\fps-counter\FPSCounter.hpp(21,10): error C1083: Cannot open include file: 'QQuickPaintedItem': No such file or directory
+  (compiling source file '../../Linphone/core/fps-counter/FPSCounter.cpp')
+  
+  FriendCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\friend\FriendCore.hpp(25,10): error C1083: Cannot open include file: 'core/variant/VariantList.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/friend/FriendCore.cpp')
+  
+  FriendGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\friend\FriendCore.hpp(25,10): error C1083: Cannot open include file: 'core/variant/VariantList.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/friend/FriendGui.cpp')
+  
+  QtLogger.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/ChatList.cpp')
+  
+  LoginPage.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\login\LoginPage.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/login/LoginPage.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\chat\ChatProxy.hpp(25,10): error C1083: Cannot open include file: 'core/chat/ChatGui.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/chat/ChatProxy.cpp')
+  
+  Notifier.cpp
+  ParticipantCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\participant\ParticipantCore.cpp(21,10): error C1083: Cannot open include file: 'QQmlApplicationEngine': No such file or directory
+  ParticipantDeviceCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\participant\ParticipantDeviceCore.hpp(24,10): error C1083: Cannot open include file: 'model/participant/ParticipantDeviceModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/participant/ParticipantDeviceCore.cpp')
+  
+  ParticipantDeviceGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\participant\ParticipantDeviceCore.hpp(24,10): error C1083: Cannot open include file: 'model/participant/ParticipantDeviceModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/participant/ParticipantDeviceGui.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/conference/ConferenceInfoList.cpp')
+  
+  ParticipantDeviceList.cpp
+  ParticipantDeviceProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\conference\ConferenceInfoProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/conference/ConferenceInfoProxy.cpp')
+  
+  ParticipantGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\participant\ParticipantCore.hpp(24,10): error C1083: Cannot open include file: 'tool/thread/SafeConnection.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/participant/ParticipantGui.cpp')
+  
+  ParticipantInfoList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\emoji\EmojiModel.cpp(26,10): error C1083: Cannot open include file: 'core/path/Paths.hpp': No such file or directory
+  ParticipantInfoProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\event-count-notifier\AbstractEventCountNotifier.cpp(23,10): error C1083: Cannot open include file: 'core/App.hpp': No such file or directory
+  ParticipantList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\event-count-notifier\EventCountNotifierSystemTrayIcon.cpp(23,10): error C1083: Cannot open include file: 'QSvgRenderer': No such file or directory
+  ParticipantProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\logger\QtLogger.cpp(22,10): error C1083: Cannot open include file: 'model/core/CoreModel.hpp': No such file or directory
+  Paths.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/participant/ParticipantDeviceList.cpp')
+  
+  DownloadablePayloadTypeCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\payload-type\PayloadTypeCore.hpp(24,10): error C1083: Cannot open include file: 'model/payload-type/PayloadTypeModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/payload-type/DownloadablePayloadTypeCore.cpp')
+  
+  PayloadTypeCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\payload-type\PayloadTypeCore.hpp(24,10): error C1083: Cannot open include file: 'model/payload-type/PayloadTypeModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/payload-type/PayloadTypeCore.cpp')
+  
+  PayloadTypeGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\payload-type\PayloadTypeCore.hpp(24,10): error C1083: Cannot open include file: 'model/payload-type/PayloadTypeModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/payload-type/PayloadTypeGui.cpp')
+  
+  PayloadTypeList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\participant\ParticipantDeviceProxy.hpp(25,10): error C1083: Cannot open include file: 'core/call/CallGui.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/participant/ParticipantDeviceProxy.cpp')
+  
+  PayloadTypeProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/participant/ParticipantInfoList.cpp')
+  
+  PhoneNumber.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\phone-number\PhoneNumber.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/phone-number/PhoneNumber.cpp')
+  
+  PhoneNumberList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\notifier\Notifier.cpp(23,10): error C1083: Cannot open include file: 'QQmlApplicationEngine': No such file or directory
+  PhoneNumberProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\participant\ParticipantInfoProxy.hpp(25,10): error C1083: Cannot open include file: 'core/chat/ChatGui.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/participant/ParticipantInfoProxy.cpp')
+  
+  ListProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/participant/ParticipantList.cpp')
+  
+  RecorderCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\participant\ParticipantProxy.hpp(25,10): error C1083: Cannot open include file: 'core/call/CallGui.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/participant/ParticipantProxy.cpp')
+  
+  RecorderGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\recorder\RecorderCore.hpp(24,10): error C1083: Cannot open include file: 'model/recorder/RecorderModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/recorder/RecorderGui.cpp')
+  
+  RegisterPage.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\register\RegisterPage.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/register/RegisterPage.cpp')
+  
+  ScreenList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\screen\ScreenList.hpp(24,10): error C1083: Cannot open include file: 'core/proxy/AbstractListProxy.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/screen/ScreenList.cpp')
+  
+  ScreenProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\screen\ScreenProxy.cpp(21,10): error C1083: Cannot open include file: 'QQuickWindow': No such file or directory
+  MagicSearchList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/payload-type/PayloadTypeList.cpp')
+  
+  MagicSearchProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/phone-number/PhoneNumberList.cpp')
+  
+  SettingsCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/payload-type/PayloadTypeProxy.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\setting\SettingsCore.hpp(24,10): error C1083: Cannot open include file: 'model/setting/SettingsModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/setting/SettingsCore.cpp')
+  
+  singleapplication.cpp
+  SingleApplicationDBus.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\singleapplication\SingleApplicationDBus.cpp(23,10): error C1083: Cannot open include file: 'QDBusInterface': No such file or directory
+  SoundPlayerCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\path\Paths.cpp(26,10): error C1083: Cannot open include file: 'config.h': No such file or directory
+  SoundPlayerGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\sound-player\SoundPlayerCore.hpp(24,10): error C1083: Cannot open include file: 'model/core/CoreModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/sound-player/SoundPlayerGui.cpp')
+  
+  TimeZone.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/phone-number/PhoneNumberProxy.cpp')
+  
+  TimeZoneList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/proxy/ListProxy.cpp')
+  
+  TimeZoneProxy.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\recorder\RecorderCore.cpp(23,10): error C1083: Cannot open include file: 'core/App.hpp': No such file or directory
+  VariantList.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\variant\VariantList.hpp(27,10): error C1083: Cannot open include file: 'core/proxy/AbstractListProxy.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/variant/VariantList.cpp')
+  
+  VideoSourceDescriptorCore.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/search/MagicSearchList.cpp')
+  
+  VideoSourceDescriptorGui.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\search\MagicSearchProxy.hpp(25,10): error C1083: Cannot open include file: 'core/search/MagicSearchList.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/search/MagicSearchProxy.cpp')
+  
+  AccountDeviceModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\account\AccountDeviceModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/account/AccountDeviceModel.cpp')
+  
+  AccountManager.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\sound-player\SoundPlayerCore.cpp(24,10): error C1083: Cannot open include file: 'core/App.hpp': No such file or directory
+  AccountManagerServicesModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\account\AccountManagerServicesRequestModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/account/AccountManagerServicesModel.cpp')
+  
+  AccountManagerServicesRequestModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\account\AccountManagerServicesRequestModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/account/AccountManagerServicesRequestModel.cpp')
+  
+  AccountModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\account\AccountModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/account/AccountModel.cpp')
+  
+  CarddavModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\address-books\carddav\CarddavModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/address-books/carddav/CarddavModel.cpp')
+  
+  LdapModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\address-books\ldap\LdapModel.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/address-books/ldap/LdapModel.cpp')
+  
+  OIDCModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\auth\OIDCModel.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/auth/OIDCModel.cpp')
+  
+  CallHistoryModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\call-history\CallHistoryModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/call-history/CallHistoryModel.cpp')
+  
+  CallModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\call\CallModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/call/CallModel.cpp')
+  
+  ChatModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\chat\ChatModel.hpp(24,10): error C1083: Cannot open include file: 'model/chat/message/content/ChatMessageContentModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/chat/ChatModel.cpp')
+  
+  ChatMessageModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\chat\message\ChatMessageModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/chat/message/ChatMessageModel.cpp')
+  
+  ChatMessageContentModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\chat\message\content\ChatMessageContentModel.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/chat/message/content/ChatMessageContentModel.cpp')
+  
+  EventLogModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\chat\message\EventLogModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/chat/message/EventLogModel.cpp')
+  
+  CliModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/timezone/TimeZoneList.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\singleapplication\singleapplication.cpp(31,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  ConferenceInfoModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\timezone\TimeZone.cpp(23,10): error C1083: Cannot open include file: 'core/App.hpp': No such file or directory
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\conference\ConferenceInfoModel.hpp(24,10): error C1083: Cannot open include file: 'model/conference/ConferenceSchedulerModel.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/conference/ConferenceInfoModel.cpp')
+  
+  ConferenceModel.cpp
+  ConferenceSchedulerModel.cpp
+  CoreModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\conference\ConferenceModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/conference/ConferenceModel.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\conference\ConferenceSchedulerModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/conference/ConferenceSchedulerModel.cpp')
+  
+  FriendModel.cpp
+  FriendsManager.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\friend\FriendModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/friend/FriendModel.cpp')
+  
+  LoggerModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\friend\FriendsManager.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/friend/FriendsManager.cpp')
+  
+  SafeObject.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\object\SafeObject.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/object/SafeObject.cpp')
+  
+  VariantObject.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\object\VariantObject.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/object/VariantObject.cpp')
+  
+  ParticipantDeviceModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\participant\ParticipantDeviceModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/participant/ParticipantDeviceModel.cpp')
+  
+  ParticipantModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\participant\ParticipantModel.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/participant/ParticipantModel.cpp')
+  
+  DownloadablePayloadTypeModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\proxy\ListProxy.hpp(25,10): error C1083: Cannot open include file: 'tool/Utils.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/timezone/TimeZoneProxy.cpp')
+  
+  PayloadTypeModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\payload-type\PayloadTypeModel.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/payload-type/PayloadTypeModel.cpp')
+  
+  RecorderModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\recorder\RecorderModel.cpp(21,10): error C1083: Cannot open include file: 'core/App.hpp': No such file or directory
+  MagicSearchModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\search\MagicSearchModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/search/MagicSearchModel.cpp')
+  
+  MediastreamerUtils.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\videoSource\VideoSourceDescriptorCore.hpp(31,10): error C1083: Cannot open include file: 'tool/LinphoneEnums.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/videoSource/VideoSourceDescriptorCore.cpp')
+  
+  SettingsModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\account\AccountManagerServicesRequestModel.hpp(24,10): error C1083: Cannot open include file: 'model/listener/Listener.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/account/AccountManager.cpp')
+  
+  SoundPlayerModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\core\videoSource\VideoSourceDescriptorCore.hpp(31,10): error C1083: Cannot open include file: 'tool/LinphoneEnums.hpp': No such file or directory
+  (compiling source file '../../Linphone/core/videoSource/VideoSourceDescriptorGui.cpp')
+  
+  ToolModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\tool\ToolModel.hpp(24,10): error C1083: Cannot open include file: 'core/call/CallCore.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/tool/ToolModel.cpp')
+  
+  VideoSourceDescriptorModel.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\videoSource\VideoSourceDescriptorModel.hpp(25,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/videoSource/VideoSourceDescriptorModel.cpp')
+  
+  AccessibilityHelper.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\payload-type\DownloadablePayloadTypeModel.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/payload-type/DownloadablePayloadTypeModel.cpp')
+  
+  FocusHelper.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\setting\MediastreamerUtils.cpp(26,10): error C1083: Cannot open include file: 'model/core/CoreModel.hpp': No such file or directory
+  KeyboardShortcuts.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\accessibility\KeyboardShortcuts.hpp(21,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/tool/accessibility/KeyboardShortcuts.cpp')
+  
+  Constants.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\cli\CliModel.hpp(31,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/cli/CliModel.cpp')
+  
+  EnumsToString.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\core\CoreModel.hpp(33,10): error C1083: Cannot open include file: 'model/account/AccountManager.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/core/CoreModel.cpp')
+  
+  FileDownloader.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\setting\SettingsModel.hpp(25,10): error C1083: Cannot open include file: 'tool/LinphoneEnums.hpp': No such file or directory
+  (compiling source file '../../Linphone/model/setting/SettingsModel.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\file\FileDownloader.cpp(21,10): error C1083: Cannot open include file: 'core/App.hpp': No such file or directory
+  FileExtractor.cpp
+  TemporaryFile.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\logger\LoggerModel.cpp(27,10): error C1083: Cannot open include file: 'config.h': No such file or directory
+  LinphoneEnums.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\accessibility\AccessibilityHelper.hpp(27,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/tool/accessibility/AccessibilityHelper.cpp')
+  
+  DesktopToolsLinux.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\native\screen-saver\ScreenSaverDBus.hpp(24,10): error C1083: Cannot open include file: 'QDBusInterface': No such file or directory
+  (compiling source file '../../Linphone/tool/native/DesktopToolsLinux.cpp')
+  
+  DesktopToolsWindows.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\model\sound-player\SoundPlayerModel.cpp(24,10): error C1083: Cannot open include file: 'model/core/CoreModel.hpp': No such file or directory
+  ScreenSaverDBus.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(53,31): error C3083: 'Capability': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(53,43): error C2039: 'None': is not a member of 'linphone::Friend'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\friend.hh(54,8):
+      see declaration of 'linphone::Friend'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(53,43): error C2065: 'None': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(53,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(54,36): error C3083: 'Capability': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(54,48): error C2039: 'GroupChat': is not a member of 'linphone::Friend'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\friend.hh(54,8):
+      see declaration of 'linphone::Friend'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(54,48): error C2065: 'GroupChat': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(54,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(55,35): error C3083: 'Capability': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(55,47): error C2039: 'LimeX3Dh': is not a member of 'linphone::Friend'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\friend.hh(54,8):
+      see declaration of 'linphone::Friend'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(55,47): error C2065: 'LimeX3Dh': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(55,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(56,44): error C3083: 'Capability': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(56,56): error C2039: 'EphemeralMessages': is not a member of 'linphone::Friend'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\friend.hh(54,8):
+      see declaration of 'linphone::Friend'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(56,56): error C2065: 'EphemeralMessages': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(56,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(60,19): error C2039: 'Capability': is not a member of 'linphone::Friend'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\friend.hh(54,8):
+      see declaration of 'linphone::Friend'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(60,19): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(60,30): error C2146: syntax error: missing ';' before identifier 'toLinphone'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(61,70): error C2039: 'Capability': is not a member of 'linphone::Friend'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\friend.hh(54,8):
+      see declaration of 'linphone::Friend'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(61,46): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(61,81): error C2143: syntax error: missing ',' before '&'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(101,59): error C2838: 'PendingDelivery': illegal qualified name in member declaration
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(101,59): error C2065: 'PendingDelivery': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(101,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(102,66): error C2838: 'FileTransferCancelling': illegal qualified name in member declaration
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(102,66): error C2065: 'FileTransferCancelling': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(102,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(170,23): error C3083: 'SecurityLevel': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(170,38): error C2039: 'None': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(170,38): error C2065: 'None': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(170,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(171,25): error C3083: 'SecurityLevel': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(171,40): error C2039: 'Unsafe': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(171,40): error C2065: 'Unsafe': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(171,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(172,36): error C3083: 'SecurityLevel': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(172,51): error C2039: 'EndToEndEncrypted': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(172,51): error C2065: 'EndToEndEncrypted': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(172,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(173,47): error C3083: 'SecurityLevel': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(173,62): error C2039: 'EndToEndEncryptedAndVerified': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(173,62): error C2065: 'EndToEndEncryptedAndVerified': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(173,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(174,40): error C3083: 'SecurityLevel': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(174,55): error C2039: 'PointToPointEncrypted': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(174,55): error C2065: 'PointToPointEncrypted': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(174,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(178,11): error C2039: 'SecurityLevel': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(179,59): error C2039: 'SecurityLevel': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(213,51): error C2838: 'ConditionalRequestFailed': illegal qualified name in member declaration
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(213,51): error C2065: 'ConditionalRequestFailed': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(213,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(214,43): error C2838: 'SasCheckRequired': illegal qualified name in member declaration
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(214,43): error C2065: 'SasCheckRequired': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(214,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(221,35): error C3083: 'Layout': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(221,43): error C2039: 'Grid': is not a member of 'linphone::Conference'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\conference.hh(58,8):
+      see declaration of 'linphone::Conference'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(221,43): error C2065: 'Grid': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(221,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(222,44): error C3083: 'Layout': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(222,52): error C2039: 'ActiveSpeaker': is not a member of 'linphone::Conference'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\conference.hh(58,8):
+      see declaration of 'linphone::Conference'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(222,52): error C2065: 'ActiveSpeaker': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(222,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(227,23): error C2039: 'Layout': is not a member of 'linphone::Conference'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\conference.hh(58,8):
+      see declaration of 'linphone::Conference'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(227,23): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(227,30): error C2146: syntax error: missing ';' before identifier 'toLinphone'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(228,74): error C2039: 'Layout': is not a member of 'linphone::Conference'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\conference.hh(58,8):
+      see declaration of 'linphone::Conference'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(228,46): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(228,81): error C2143: syntax error: missing ',' before '&'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(228,33): error C2556: 'LinphoneEnums::ConferenceLayout LinphoneEnums::fromLinphone(const int)': overloaded function differs only by return type from 'LinphoneEnums::FriendCapability LinphoneEnums::fromLinphone(const int)'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(61,33):
+      see declaration of 'LinphoneEnums::fromLinphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(228,33): error C2371: 'LinphoneEnums::fromLinphone': redefinition; different basic types
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(61,33):
+      see declaration of 'LinphoneEnums::fromLinphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(264,38): error C3083: 'Aggregation': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(264,51): error C2039: 'Friend': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(264,51): error C2065: 'Friend': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(264,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(265,36): error C3083: 'Aggregation': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(265,49): error C2039: 'None': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(265,49): error C2065: 'None': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(265,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(269,24): error C2039: 'Aggregation': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(269,24): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(269,36): error C2146: syntax error: missing ';' before identifier 'toLinphone'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(270,81): error C2039: 'Aggregation': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(270,52): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(270,93): error C2143: syntax error: missing ',' before '&'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(270,39): error C2556: 'LinphoneEnums::MagicSearchAggregation LinphoneEnums::fromLinphone(const int)': overloaded function differs only by return type from 'LinphoneEnums::FriendCapability LinphoneEnums::fromLinphone(const int)'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(61,33):
+      see declaration of 'LinphoneEnums::fromLinphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(273,36): error C3083: 'Source': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(273,44): error C2039: 'None': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(273,44): error C2065: 'None': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(273,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(274,39): error C3083: 'Source': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(274,47): error C2039: 'Friends': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(274,47): error C2065: 'Friends': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(274,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(275,40): error C3083: 'Source': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(275,48): error C2039: 'CallLogs': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(275,48): error C2065: 'CallLogs': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(275,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(276,43): error C3083: 'Source': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(276,51): error C2039: 'LdapServers': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(276,51): error C2065: 'LdapServers': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(276,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(277,41): error C3083: 'Source': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(277,49): error C2039: 'ChatRooms': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(277,49): error C2065: 'ChatRooms': undeclared identifier
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(277,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(277,2): error C1003: error count exceeds 100; stopping compilation
+  (compiling source file '../../Linphone/tool/EnumsToString.cpp')
+  
+  AvatarProvider.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\providers\AvatarProvider.cpp(21,10): error C1083: Cannot open include file: 'core/path/Paths.hpp': No such file or directory
+  EmojiProvider.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\accessibility\FocusHelper.hpp(26,10): error C1083: Cannot open include file: 'QQuickItem': No such file or directory
+  (compiling source file '../../Linphone/tool/accessibility/FocusHelper.cpp')
+  
+  ExternalImageProvider.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\providers\ExternalImageProvider.cpp(21,10): error C1083: Cannot open include file: 'core/path/Paths.hpp': No such file or directory
+  ImageProvider.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\file\TemporaryFile.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/tool/file/TemporaryFile.cpp')
+  
+  ScreenProvider.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\providers\ScreenProvider.hpp(24,10): error C1083: Cannot open include file: 'QQuickImageProvider': No such file or directory
+  (compiling source file '../../Linphone/tool/providers/ScreenProvider.cpp')
+  
+  ThumbnailProvider.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\providers\ThumbnailProvider.hpp(24,10): error C1083: Cannot open include file: 'QQuickAsyncImageProvider': No such file or directory
+  (compiling source file '../../Linphone/tool/providers/ThumbnailProvider.cpp')
+  
+  VideoFrameGrabber.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\providers\VideoFrameGrabber.hpp(24,10): error C1083: Cannot open include file: 'QMediaPlayer': No such file or directory
+  (compiling source file '../../Linphone/tool/providers/VideoFrameGrabber.cpp')
+  
+  QExifImageHeader.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\Constants.hpp(29,10): error C1083: Cannot open include file: 'config.h': No such file or directory
+  (compiling source file '../../Linphone/tool/Constants.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(53,31): error C3083: 'Capability': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(53,43): error C2039: 'None': is not a member of 'linphone::Friend'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\friend.hh(54,8):
+      see declaration of 'linphone::Friend'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(53,43): error C2065: 'None': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(53,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(54,36): error C3083: 'Capability': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(54,48): error C2039: 'GroupChat': is not a member of 'linphone::Friend'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\friend.hh(54,8):
+      see declaration of 'linphone::Friend'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(54,48): error C2065: 'GroupChat': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(54,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(55,35): error C3083: 'Capability': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(55,47): error C2039: 'LimeX3Dh': is not a member of 'linphone::Friend'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\friend.hh(54,8):
+      see declaration of 'linphone::Friend'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(55,47): error C2065: 'LimeX3Dh': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(55,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(56,44): error C3083: 'Capability': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(56,56): error C2039: 'EphemeralMessages': is not a member of 'linphone::Friend'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\friend.hh(54,8):
+      see declaration of 'linphone::Friend'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(56,56): error C2065: 'EphemeralMessages': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(56,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(60,19): error C2039: 'Capability': is not a member of 'linphone::Friend'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\friend.hh(54,8):
+      see declaration of 'linphone::Friend'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(60,19): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(60,30): error C2146: syntax error: missing ';' before identifier 'toLinphone'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(61,70): error C2039: 'Capability': is not a member of 'linphone::Friend'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\friend.hh(54,8):
+      see declaration of 'linphone::Friend'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(61,46): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(61,81): error C2143: syntax error: missing ',' before '&'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(101,59): error C2838: 'PendingDelivery': illegal qualified name in member declaration
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(101,59): error C2065: 'PendingDelivery': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(101,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(102,66): error C2838: 'FileTransferCancelling': illegal qualified name in member declaration
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(102,66): error C2065: 'FileTransferCancelling': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(102,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(170,23): error C3083: 'SecurityLevel': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(170,38): error C2039: 'None': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(170,38): error C2065: 'None': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(170,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(171,25): error C3083: 'SecurityLevel': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(171,40): error C2039: 'Unsafe': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(171,40): error C2065: 'Unsafe': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(171,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(172,36): error C3083: 'SecurityLevel': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(172,51): error C2039: 'EndToEndEncrypted': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(172,51): error C2065: 'EndToEndEncrypted': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(172,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(173,47): error C3083: 'SecurityLevel': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(173,62): error C2039: 'EndToEndEncryptedAndVerified': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(173,62): error C2065: 'EndToEndEncryptedAndVerified': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(173,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(174,40): error C3083: 'SecurityLevel': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(174,55): error C2039: 'PointToPointEncrypted': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(174,55): error C2065: 'PointToPointEncrypted': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(174,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(178,11): error C2039: 'SecurityLevel': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(179,59): error C2039: 'SecurityLevel': is not a member of 'linphone'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\ldap.hh(30,11):
+      see declaration of 'linphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(213,51): error C2838: 'ConditionalRequestFailed': illegal qualified name in member declaration
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(213,51): error C2065: 'ConditionalRequestFailed': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(213,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(214,43): error C2838: 'SasCheckRequired': illegal qualified name in member declaration
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(214,43): error C2065: 'SasCheckRequired': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(214,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(221,35): error C3083: 'Layout': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(221,43): error C2039: 'Grid': is not a member of 'linphone::Conference'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\conference.hh(58,8):
+      see declaration of 'linphone::Conference'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(221,43): error C2065: 'Grid': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(221,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(222,44): error C3083: 'Layout': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(222,52): error C2039: 'ActiveSpeaker': is not a member of 'linphone::Conference'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\conference.hh(58,8):
+      see declaration of 'linphone::Conference'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(222,52): error C2065: 'ActiveSpeaker': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(222,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(227,23): error C2039: 'Layout': is not a member of 'linphone::Conference'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\conference.hh(58,8):
+      see declaration of 'linphone::Conference'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(227,23): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(227,30): error C2146: syntax error: missing ';' before identifier 'toLinphone'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(228,74): error C2039: 'Layout': is not a member of 'linphone::Conference'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\conference.hh(58,8):
+      see declaration of 'linphone::Conference'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(228,46): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(228,81): error C2143: syntax error: missing ',' before '&'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(228,33): error C2556: 'LinphoneEnums::ConferenceLayout LinphoneEnums::fromLinphone(const int)': overloaded function differs only by return type from 'LinphoneEnums::FriendCapability LinphoneEnums::fromLinphone(const int)'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(61,33):
+      see declaration of 'LinphoneEnums::fromLinphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(228,33): error C2371: 'LinphoneEnums::fromLinphone': redefinition; different basic types
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(61,33):
+      see declaration of 'LinphoneEnums::fromLinphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(264,38): error C3083: 'Aggregation': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(264,51): error C2039: 'Friend': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(264,51): error C2065: 'Friend': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(264,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(265,36): error C3083: 'Aggregation': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(265,49): error C2039: 'None': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(265,49): error C2065: 'None': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(265,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(269,24): error C2039: 'Aggregation': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(269,24): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(269,36): error C2146: syntax error: missing ';' before identifier 'toLinphone'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+  CallbackHelper.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(270,81): error C2039: 'Aggregation': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(270,52): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(270,93): error C2143: syntax error: missing ',' before '&'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(270,39): error C2556: 'LinphoneEnums::MagicSearchAggregation LinphoneEnums::fromLinphone(const int)': overloaded function differs only by return type from 'LinphoneEnums::FriendCapability LinphoneEnums::fromLinphone(const int)'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(61,33):
+      see declaration of 'LinphoneEnums::fromLinphone'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(273,36): error C3083: 'Source': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(273,44): error C2039: 'None': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(273,44): error C2065: 'None': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(273,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(274,39): error C3083: 'Source': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(274,47): error C2039: 'Friends': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(274,47): error C2065: 'Friends': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(274,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(275,40): error C3083: 'Source': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(275,48): error C2039: 'CallLogs': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(275,48): error C2065: 'CallLogs': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(275,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(276,43): error C3083: 'Source': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(276,51): error C2039: 'LdapServers': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(276,51): error C2065: 'LdapServers': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(276,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(277,41): error C3083: 'Source': the symbol to the left of a '::' must be a type
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(277,49): error C2039: 'ChatRooms': is not a member of 'linphone::MagicSearch'
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+      C:\Users\Amal\Desktop\ip-phone\linphone-sdk-x64-5.2.2-pre.4+dd1c3a3\include\linphone++\magic_search.hh(42,8):
+      see declaration of 'linphone::MagicSearch'
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(277,49): error C2065: 'ChatRooms': undeclared identifier
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(277,2): error C2056: illegal expression
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\LinphoneEnums.hpp(277,2): error C1003: error count exceeds 100; stopping compilation
+  (compiling source file '../../Linphone/tool/LinphoneEnums.cpp')
+  
+  Thread.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\file\FileDownloader.hpp(24,10): error C1083: Cannot open include file: 'tool/AbstractObject.hpp': No such file or directory
+  (compiling source file '../../Linphone/tool/file/FileExtractor.cpp')
+  
+  DashRectangle.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\native\screen-saver\ScreenSaverDBus.cpp(22,10): error C1083: Cannot open include file: 'QDBusPendingCallWatcher': No such file or directory
+  Utils.cpp
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\native\DesktopToolsWindows.cpp(22,10): error C1083: Cannot open include file: 'config.h': No such file or directory
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\thread\Thread.cpp(22,10): error C1083: Cannot open include file: 'core/App.hpp': No such file or directory
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\request\CallbackHelper.cpp(22,10): error C1083: Cannot open include file: 'core/App.hpp': No such file or directory
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\providers\EmojiProvider.cpp(24,10): error C1083: Cannot open include file: 'QQmlPropertyMap': No such file or directory
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\providers\ImageProvider.cpp(24,10): error C1083: Cannot open include file: 'QQmlPropertyMap': No such file or directory
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\ui\DashRectangle.hpp(26,10): error C1083: Cannot open include file: 'QQuickPaintedItem': No such file or directory
+  (compiling source file '../../Linphone/tool/ui/DashRectangle.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\Constants.hpp(29,10): error C1083: Cannot open include file: 'config.h': No such file or directory
+  (compiling source file '../../Linphone/tool/QExifImageHeader.cpp')
+  
+C:\Users\Amal\Desktop\ip-phone\Linphone\tool\Constants.hpp(29,10): error C1083: Cannot open include file: 'config.h': No such file or directory
+  (compiling source file '../../Linphone/tool/Utils.cpp')
+  
